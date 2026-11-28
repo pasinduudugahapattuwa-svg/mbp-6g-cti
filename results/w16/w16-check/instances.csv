@@ -1,0 +1,4 @@
+run,scenario,technique,family,detected,technique_correct,incidents,time_to_detect_s
+w16-check,rogue_xapp,rogue_xapp_e2,classical,True,True,1,4.976015329360962
+w16-check,quantum_gate_insertion,gate_insertion,quantum,True,True,1,38.07720351219177
+w16-check,model_extraction,model_extraction,ai,True,True,1,30.76632070541382

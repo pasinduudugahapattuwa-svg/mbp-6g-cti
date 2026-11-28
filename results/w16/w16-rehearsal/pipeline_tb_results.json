@@ -1,0 +1,76 @@
+{
+ "runs": [
+  "w16-rehearsal"
+ ],
+ "pipeline": "mbp-ai-cti-pipeline-1.0",
+ "merge_gap_min": 5.0,
+ "corr_window_min": 2.0,
+ "cooc": "damped",
+ "quantum_merge": true,
+ "quantum_gap_min": 2.0,
+ "stats": {
+  "incidents_created": 9,
+  "events": 29,
+  "indicators_updated": 1,
+  "incidents_updated": 20,
+  "sightings_created": 1,
+  "sightings_updated": 2
+ },
+ "incidents": 9,
+ "co_occurrence_links_unique": 0,
+ "incidents_by_technique": {
+  "bulk_capture": 1,
+  "evasion": 1,
+  "gate_insertion": 1,
+  "measurement_tampering": 1,
+  "ml_dos": 1,
+  "model_extraction": 1,
+  "pqc_abnormal": 1,
+  "rogue_xapp_e2": 1,
+  "thermal_relaxation": 1
+ },
+ "pipeline_latency_ms": {
+  "median": 1.0510769998290925,
+  "p95": 1.5320624001105898,
+  "max": 1.7791840000427328
+ },
+ "offline_checks": "13/13",
+ "failed_checks": [],
+ "detect_to_query_s": {
+  "n": 29,
+  "median": 0.31,
+  "p95": 30.493399999999998,
+  "max": 30.867
+ },
+ "detect_to_full_context_s": {
+  "n": 29,
+  "median": 0.41,
+  "p95": 30.5324,
+  "max": 30.902
+ },
+ "detect_to_ingest_s": {
+  "n": 29,
+  "median": 0.211,
+  "p95": 0.4791999999999999,
+  "max": 0.769
+ },
+ "prep_s": {
+  "n": 29,
+  "median": 0.002,
+  "p95": 0.003,
+  "max": 0.004
+ },
+ "incident_import_s": {
+  "n": 29,
+  "median": 0.034,
+  "p95": 0.04179999999999999,
+  "max": 0.053
+ },
+ "context_import_s": {
+  "n": 29,
+  "median": 0.046,
+  "p95": 0.1608,
+  "max": 0.188
+ },
+ "w2_target_p95_lt_5s": false
+}

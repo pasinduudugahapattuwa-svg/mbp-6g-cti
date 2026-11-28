@@ -1,0 +1,30 @@
+{
+  "batch_threshold": 0.5256367936971861,
+  "k": 20,
+  "classes": [
+    "amplitude_damping",
+    "clean",
+    "depolarizing_noise",
+    "gate_insertion",
+    "measurement_tampering",
+    "pulse_level_attack",
+    "swap_injection",
+    "thermal_relaxation"
+  ],
+  "detector": "mbp-quantum-detector-1.0",
+  "trained_on": "quantum_attack_balanced_1M_dataset.csv",
+  "sample_rows": 200000,
+  "seed": 42,
+  "test_macro_f1": 0.5678820816367102,
+  "test_accuracy": 0.6385,
+  "versions": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.8",
+    "stix2": "3.0.2",
+    "joblib": "1.6.0"
+  },
+  "python": "3.12.7"
+}

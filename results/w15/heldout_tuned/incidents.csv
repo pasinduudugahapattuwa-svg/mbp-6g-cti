@@ -1,0 +1,10 @@
+incident,technique,family,site,asset,events,updates,severity,matched_indicators,repeat,co_occurring,first,last,true_event_share,technique_correct
+incident--f18ca662-5c3a-5b2f-b2ae-d9f6a97160d7,thermal_relaxation,quantum,srsran-tb-1,quantum-backend-1,2,1,1,0,False,0,2026-11-26 13:34:07.898170710+00:00,2026-11-26 13:36:47.122574329+00:00,1.0,1.0
+incident--ba959fad-cc41-586c-a99a-494dbe2bbebb,ml_dos,ai,srsran-tb-1,ml-svc-1,6,5,3,0,False,0,2026-11-26 13:39:45.812043428+00:00,2026-11-26 13:42:45.812043428+00:00,1.0,1.0
+incident--f64d0859-f10d-5f10-8823-848918f37b0c,depolarizing_noise,quantum,srsran-tb-1,quantum-backend-1,9,8,2,0,False,0,2026-11-26 13:52:08.638932943+00:00,2026-11-26 13:55:07.731675386+00:00,0.8888888888888888,0.8888888888888888
+incident--198d5521-3e18-5e62-99bd-353d4fb9cae0,rogue_xapp_e2,classical,srsran-tb-1,ric-1,7,6,3,0,False,0,2026-11-26 14:03:45.812043428+00:00,2026-11-26 14:07:15.812043428+00:00,0.8571428571428571,0.0
+incident--08fe473a-bc5d-510e-b03c-b91761332f6a,gate_insertion,quantum,srsran-tb-1,quantum-backend-1,9,8,3,0,False,0,2026-11-26 14:10:10.873355627+00:00,2026-11-26 14:13:10.082679510+00:00,1.0,1.0
+incident--16e91a22-246b-5790-b1d3-e24cf77155d9,pqc_abnormal,pqc,srsran-tb-1,pqc-endpoint-1,6,5,4,0,False,0,2026-11-26 14:16:15.812043428+00:00,2026-11-26 14:19:15.812043428+00:00,1.0,0.0
+incident--1fb8113c-5f01-5a2f-805a-b436f354af48,bulk_capture,pqc,srsran-tb-1,core-upf-1,6,5,3,1,False,0,2026-11-26 14:22:15.812043428+00:00,2026-11-26 14:25:15.812043428+00:00,1.0,1.0
+incident--a88262f8-44ee-57cd-aae3-ef35e4731a76,model_extraction,ai,srsran-tb-1,ml-svc-1,6,5,3,0,False,0,2026-11-26 14:28:15.812043428+00:00,2026-11-26 14:31:15.812043428+00:00,1.0,1.0
+incident--0e250a24-8b4d-5750-9452-178ee22e49c2,evasion,ai,srsran-tb-1,ml-svc-1,6,5,3,0,False,0,2026-11-26 14:40:15.812043428+00:00,2026-11-26 14:43:15.812043428+00:00,1.0,1.0

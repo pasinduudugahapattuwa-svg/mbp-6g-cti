@@ -1,0 +1,3133 @@
+{
+  "type": "bundle",
+  "id": "bundle--d39160ec-06af-401a-8f6a-e81aebd53dcc",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.90829Z",
+      "modified": "2026-10-26T10:12:53.90829Z",
+      "name": "MBP SHIELD-6G CTI (test)",
+      "identity_class": "organization"
+    },
+    {
+      "type": "extension-definition",
+      "spec_version": "2.1",
+      "id": "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.908459Z",
+      "modified": "2026-10-26T10:12:53.908459Z",
+      "name": "x-oran-asset",
+      "schema": "MBP W7 data model: properties of O-RAN / 6G assets",
+      "version": "0.1.0",
+      "extension_types": [
+        "property-extension"
+      ]
+    },
+    {
+      "type": "extension-definition",
+      "spec_version": "2.1",
+      "id": "extension-definition--048127df-1d2c-4931-8cb4-1fb0cb567a89",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.908865Z",
+      "modified": "2026-10-26T10:12:53.908865Z",
+      "name": "x-ai-asset",
+      "schema": "MBP W7 data model: AI models, datasets and pipelines",
+      "version": "0.1.0",
+      "extension_types": [
+        "property-extension"
+      ]
+    },
+    {
+      "type": "extension-definition",
+      "spec_version": "2.1",
+      "id": "extension-definition--321150a0-2606-4fe5-93ce-d2fa267c2fa9",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.908965Z",
+      "modified": "2026-10-26T10:12:53.908965Z",
+      "name": "x-crypto-asset",
+      "schema": "MBP W7 data model: cryptographic assets (completed in W9)",
+      "version": "0.1.0",
+      "extension_types": [
+        "property-extension"
+      ]
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--e73543c1-71e5-40bb-b471-7e4987937986",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.909049Z",
+      "modified": "2026-10-26T10:12:53.909049Z",
+      "name": "SMO (lab site A)",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:smo",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "high",
+          "extension_type": "property-extension",
+          "oran_role": "smo",
+          "release": "TBD",
+          "site": "lab-A",
+          "vendor": "TBD"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--a1f8ad60-5e94-40eb-9879-f49199ba2790",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.909183Z",
+      "modified": "2026-10-26T10:12:53.909183Z",
+      "name": "Non-RT RIC (lab site A)",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:non-rt-ric",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "high",
+          "extension_type": "property-extension",
+          "oran_role": "non-rt-ric",
+          "site": "lab-A"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.909294Z",
+      "modified": "2026-10-26T10:12:53.909294Z",
+      "name": "Near-RT RIC (lab site A)",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:near-rt-ric",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "high",
+          "extension_type": "property-extension",
+          "oran_role": "near-rt-ric",
+          "site": "lab-A"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--273139db-6486-4e8d-a953-e5524801ca76",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.9094Z",
+      "modified": "2026-10-26T10:12:53.9094Z",
+      "name": "O-CU-CP 1",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:o-cu-cp",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "high",
+          "extension_type": "property-extension",
+          "oran_role": "o-cu-cp",
+          "site": "lab-A"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--6e50e611-0d5f-4f6f-9fe4-cffb354d4922",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.909503Z",
+      "modified": "2026-10-26T10:12:53.909503Z",
+      "name": "O-CU-UP 1",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:o-cu-up",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "high",
+          "extension_type": "property-extension",
+          "oran_role": "o-cu-up",
+          "site": "lab-A"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--6e74d1e3-a7a8-4f85-b024-99f01734f04c",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.9096Z",
+      "modified": "2026-10-26T10:12:53.9096Z",
+      "name": "O-DU 1",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:o-du",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "high",
+          "extension_type": "property-extension",
+          "oran_role": "o-du",
+          "site": "lab-A"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--076810b8-58f0-40f3-8af4-a6871f9688f6",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.909697Z",
+      "modified": "2026-10-26T10:12:53.909697Z",
+      "name": "O-RU 1",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:o-ru",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "medium",
+          "extension_type": "property-extension",
+          "oran_role": "o-ru",
+          "site": "lab-A"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--243d2185-3667-4e6d-a748-ffc7863115d5",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.90979Z",
+      "modified": "2026-10-26T10:12:53.90979Z",
+      "name": "O-Cloud (lab site A)",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:o-cloud",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "high",
+          "extension_type": "property-extension",
+          "oran_role": "o-cloud",
+          "site": "lab-A"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--dccf9159-3837-4042-a618-b3a1beefe1c9",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.909882Z",
+      "modified": "2026-10-26T10:12:53.909882Z",
+      "name": "xApp: traffic steering",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:xapp",
+        "oran:app:third-party",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "medium",
+          "extension_type": "property-extension",
+          "oran_role": "xapp",
+          "release": "1.2.0",
+          "site": "lab-A",
+          "vendor": "example-vendor"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--9530b9f9-e116-4924-a12f-20203d7572b0",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.909984Z",
+      "modified": "2026-10-26T10:12:53.909984Z",
+      "name": "rApp: energy saving",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:rapp",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "medium",
+          "extension_type": "property-extension",
+          "oran_role": "rapp",
+          "release": "0.9.0",
+          "site": "lab-A"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--e953f7ea-b0d2-4419-8abd-ad2dfee7f569",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.910079Z",
+      "modified": "2026-10-26T10:12:53.910079Z",
+      "name": "Network slice: URLLC-1",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:slice",
+        "6g:slice:urllc",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "high",
+          "extension_type": "property-extension",
+          "oran_role": "slice",
+          "slice_ids": [
+            "sst1-sd000001"
+          ]
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--89a699c7-da8a-4cd3-98d7-0d1be3a2071e",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.910175Z",
+      "modified": "2026-10-26T10:12:53.910175Z",
+      "name": "MEC node 1",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:mec-node",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "criticality": "medium",
+          "extension_type": "property-extension",
+          "oran_role": "mec-node",
+          "site": "lab-A"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--29ddc55e-148b-4b4d-bdb6-006141a34030",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.910271Z",
+      "modified": "2026-10-26T10:12:53.910271Z",
+      "name": "E2 termination on Near-RT RIC",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:interface",
+        "oran:interface:e2",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "extension_type": "property-extension",
+          "interface_name": "E2",
+          "oran_role": "interface",
+          "plane": "control"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--054104fb-9739-4fcf-9723-095fb3660376",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.910367Z",
+      "modified": "2026-10-26T10:12:53.910367Z",
+      "name": "A1 termination on Near-RT RIC",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:interface",
+        "oran:interface:a1",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "extension_type": "property-extension",
+          "interface_name": "A1",
+          "oran_role": "interface",
+          "plane": "policy"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--88413a55-eb35-40a4-85f6-09eff3b3733b",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.910461Z",
+      "modified": "2026-10-26T10:12:53.910461Z",
+      "name": "O1 termination on O-DU 1",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:interface",
+        "oran:interface:o1",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "extension_type": "property-extension",
+          "interface_name": "O1",
+          "oran_role": "interface",
+          "plane": "management"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--c7525935-11ac-4c65-9ae7-dbb380a130f8",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.910558Z",
+      "modified": "2026-10-26T10:12:53.910558Z",
+      "name": "Open Fronthaul on O-RU 1",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "oran:role:interface",
+        "oran:interface:ofh",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--1a4f5070-3f3c-424c-9324-dd7853accae2": {
+          "extension_type": "property-extension",
+          "interface_name": "Open Fronthaul",
+          "oran_role": "interface",
+          "plane": "cuspm"
+        }
+      }
+    },
+    {
+      "type": "software",
+      "spec_version": "2.1",
+      "id": "software--79c4c485-a8d8-50a8-a1c5-281e2c3c73de",
+      "name": "traffic-steering-xapp",
+      "vendor": "example-vendor",
+      "version": "1.2.0"
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.910984Z",
+      "modified": "2026-10-26T10:12:53.910984Z",
+      "name": "AI model: anomaly detector in traffic-steering xApp",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "ai:asset:model",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "object_marking_refs": [
+        "marking-definition--f88d31f6-486f-44da-b317-01333bde0b82"
+      ],
+      "extensions": {
+        "extension-definition--048127df-1d2c-4931-8cb4-1fb0cb567a89": {
+          "asset_kind": "model",
+          "extension_type": "property-extension",
+          "digest_semantics": "model-artifact",
+          "model_digest_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "model_family": "autoencoder",
+          "model_version": "2026.10.1",
+          "owner": "MBP lab"
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--68fff56e-cdf0-4968-8df0-7abc1ccefd5e",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.91109Z",
+      "modified": "2026-10-26T10:12:53.91109Z",
+      "name": "Dataset: KPM training set v3",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "ai:asset:dataset",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "extensions": {
+        "extension-definition--048127df-1d2c-4931-8cb4-1fb0cb567a89": {
+          "asset_kind": "dataset",
+          "extension_type": "property-extension",
+          "provenance": "lab KPM collection, Oct 2026",
+          "record_count": 0
+        }
+      }
+    },
+    {
+      "type": "infrastructure",
+      "spec_version": "2.1",
+      "id": "infrastructure--7e862bad-059f-4a4a-86e8-fce75ad4d48c",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.911178Z",
+      "modified": "2026-10-26T10:12:53.911178Z",
+      "name": "O1 TLS certificate (O-DU 1)",
+      "infrastructure_types": [
+        "undefined"
+      ],
+      "labels": [
+        "pqc:asset:certificate",
+        "pqc:status:classical",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "extensions": {
+        "extension-definition--321150a0-2606-4fe5-93ce-d2fa267c2fa9": {
+          "algorithm": "ECDSA-P256",
+          "extension_type": "property-extension",
+          "not_after": "2031-01-01T00:00:00Z",
+          "pqc_status": "classical",
+          "protocol": "TLS 1.3"
+        }
+      }
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--e10a2859-8fa0-4c35-a70d-e85035821208",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913291Z",
+      "modified": "2026-10-26T10:12:53.913291Z",
+      "name": "CVE-TEST-0001 (placeholder) xApp SDK auth bypass",
+      "description": "Test vulnerability; replace with a real CVE in W8.",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913362Z",
+      "modified": "2026-10-26T10:12:53.913362Z",
+      "name": "Malicious or compromised xApp abuses E2 control",
+      "labels": [
+        "oran:threat",
+        "6g:domain:ran",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "O-RAN Alliance WG11 threat model",
+          "description": "map to the matching threat identifier"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e8a6618c-d7f0-4e74-ba80-f13b8dbb03fd",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913498Z",
+      "modified": "2026-10-26T10:12:53.913498Z",
+      "name": "A1 policy manipulation",
+      "labels": [
+        "oran:threat",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--efd8aefd-80ce-4dfe-8d02-793011fd98c2",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913571Z",
+      "modified": "2026-10-26T10:12:53.913571Z",
+      "name": "Open Fronthaul spoofing or jamming",
+      "labels": [
+        "oran:threat",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--886f9e24-a525-4d16-9474-b59bd1fd87c7",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913637Z",
+      "modified": "2026-10-26T10:12:53.913637Z",
+      "name": "Training-data poisoning of RIC ML model",
+      "labels": [
+        "ai:threat:poisoning",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "MITRE ATLAS",
+          "description": "Poison Training Data (confirm ID)"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--1296434e-869e-4454-b328-5b26b56be900",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913749Z",
+      "modified": "2026-10-26T10:12:53.913749Z",
+      "name": "Adversarial evasion of RAN anomaly detector",
+      "labels": [
+        "ai:threat:evasion",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "MITRE ATLAS",
+          "description": "Evade ML Model (confirm ID)"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6dc3b0d3-7329-4014-aec0-7d0fcbb8a223",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913853Z",
+      "modified": "2026-10-26T10:12:53.913853Z",
+      "name": "Cryptographic downgrade on management interface",
+      "labels": [
+        "pqc:threat:downgrade",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--7622a9ad-8fce-4c4c-adc5-e2ba3ea73946",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913922Z",
+      "modified": "2026-10-26T10:12:53.913922Z",
+      "name": "Enforce signed xApp onboarding and E2 access control",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ad21d570-cac9-4be6-877b-db3b533c1a6e",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913995Z",
+      "modified": "2026-10-26T10:12:53.913995Z",
+      "name": "Unapproved xApp package version",
+      "pattern": "[software:name = 'traffic-steering-xapp' AND software:version = '1.2.0']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-10-26T00:00:00Z",
+      "labels": [
+        "oran:indicator",
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 60,
+      "object_marking_refs": [
+        "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c480e724-6625-49c4-817d-616fbe73216a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.918379Z",
+      "modified": "2026-10-26T10:12:53.918379Z",
+      "name": "Unexpected SCTP peer on E2",
+      "pattern": "[network-traffic:protocols[*] = 'sctp' AND network-traffic:src_ref.value = '198.51.100.23']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-10-26T00:00:00Z",
+      "labels": [
+        "oran:indicator",
+        "oran:interface:e2",
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 50
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--cec0294c-86c8-52cc-8448-ba43593736df",
+      "value": "198.51.100.23"
+    },
+    {
+      "type": "network-traffic",
+      "spec_version": "2.1",
+      "id": "network-traffic--deb2fa51-39ae-5f2c-9a2e-235bc058e4c8",
+      "src_ref": "ipv4-addr--cec0294c-86c8-52cc-8448-ba43593736df",
+      "protocols": [
+        "sctp"
+      ]
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--a9d0bfbb-2df0-4cab-8685-e78433649803",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.923484Z",
+      "modified": "2026-10-26T10:12:53.923484Z",
+      "first_observed": "2026-10-26T00:00:00Z",
+      "last_observed": "2026-10-26T00:00:00Z",
+      "number_observed": 1,
+      "object_refs": [
+        "ipv4-addr--cec0294c-86c8-52cc-8448-ba43593736df",
+        "network-traffic--deb2fa51-39ae-5f2c-9a2e-235bc058e4c8"
+      ],
+      "labels": [
+        "assertion:observed",
+        "source:telemetry:e2-monitor",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "incident",
+      "spec_version": "2.1",
+      "id": "incident--6e88e9cd-0774-41e4-aa39-f6b086ce4bb9",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.923637Z",
+      "modified": "2026-10-26T10:12:53.923637Z",
+      "name": "Suspicious E2 association attempt at lab site A",
+      "description": "Detector output; hypothesis until confirmed by an analyst.",
+      "labels": [
+        "assertion:automated",
+        "source:detector:ran-anomaly@0.1",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 55
+    },
+    {
+      "type": "sighting",
+      "spec_version": "2.1",
+      "id": "sighting--c56973d0-9f35-4ef8-9192-8393a304f9cf",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.923718Z",
+      "modified": "2026-10-26T10:12:53.923718Z",
+      "sighting_of_ref": "indicator--c480e724-6625-49c4-817d-616fbe73216a",
+      "observed_data_refs": [
+        "observed-data--a9d0bfbb-2df0-4cab-8685-e78433649803"
+      ],
+      "where_sighted_refs": [
+        "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0"
+      ],
+      "labels": [
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--cc2fd49c-be49-4f82-bd7b-b131167b56c1",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.923822Z",
+      "modified": "2026-10-26T10:12:53.923822Z",
+      "content": "Analyst judgment: consistent with misconfigured test RU, not an attack.",
+      "object_refs": [
+        "incident--6e88e9cd-0774-41e4-aa39-f6b086ce4bb9"
+      ],
+      "labels": [
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--316aca11-8fe0-41cc-9a3d-d4791b151363",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.911269Z",
+      "modified": "2026-10-26T10:12:53.911269Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--e73543c1-71e5-40bb-b471-7e4987937986",
+      "target_ref": "infrastructure--a1f8ad60-5e94-40eb-9879-f49199ba2790",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--6e38d31a-78b1-483a-959b-808a635fc1bb",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.911492Z",
+      "modified": "2026-10-26T10:12:53.911492Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--e73543c1-71e5-40bb-b471-7e4987937986",
+      "target_ref": "infrastructure--243d2185-3667-4e6d-a748-ffc7863115d5",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cb7411cd-1740-43d6-99eb-e7f84502b327",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.911587Z",
+      "modified": "2026-10-26T10:12:53.911587Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "target_ref": "infrastructure--29ddc55e-148b-4b4d-bdb6-006141a34030",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--12b043d3-ea38-4583-bca2-359bf7f6a9ef",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.911678Z",
+      "modified": "2026-10-26T10:12:53.911678Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "target_ref": "infrastructure--054104fb-9739-4fcf-9723-095fb3660376",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--223a7d74-0410-4330-96aa-bd7b58acbc53",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.911766Z",
+      "modified": "2026-10-26T10:12:53.911766Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "target_ref": "infrastructure--dccf9159-3837-4042-a618-b3a1beefe1c9",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1f73d83a-8326-417d-8cc0-0b19535fcfbf",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.911851Z",
+      "modified": "2026-10-26T10:12:53.911851Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--a1f8ad60-5e94-40eb-9879-f49199ba2790",
+      "target_ref": "infrastructure--9530b9f9-e116-4924-a12f-20203d7572b0",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--775138e0-7048-4be6-95b0-74dbe1493955",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.911998Z",
+      "modified": "2026-10-26T10:12:53.911998Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--6e74d1e3-a7a8-4f85-b024-99f01734f04c",
+      "target_ref": "infrastructure--88413a55-eb35-40a4-85f6-09eff3b3733b",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--21f67f65-7568-4d2d-876d-6585bc4f7fd9",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.91209Z",
+      "modified": "2026-10-26T10:12:53.91209Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--076810b8-58f0-40f3-8af4-a6871f9688f6",
+      "target_ref": "infrastructure--c7525935-11ac-4c65-9ae7-dbb380a130f8",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--04a5f73b-e3a6-4eec-8803-e2f32ddd35b8",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.912177Z",
+      "modified": "2026-10-26T10:12:53.912177Z",
+      "relationship_type": "communicates-with",
+      "description": "E2 association",
+      "source_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "target_ref": "infrastructure--6e74d1e3-a7a8-4f85-b024-99f01734f04c",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7b97cbc6-6cff-4d75-a5f8-e6ae43e40af8",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.912264Z",
+      "modified": "2026-10-26T10:12:53.912264Z",
+      "relationship_type": "communicates-with",
+      "description": "E2 association",
+      "source_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "target_ref": "infrastructure--273139db-6486-4e8d-a953-e5524801ca76",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5dd9894c-83f2-4530-a731-860b3763913a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.912345Z",
+      "modified": "2026-10-26T10:12:53.912345Z",
+      "relationship_type": "communicates-with",
+      "description": "A1 policy",
+      "source_ref": "infrastructure--a1f8ad60-5e94-40eb-9879-f49199ba2790",
+      "target_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--46f76ca1-0f93-462b-9294-c25aba3f707d",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.912426Z",
+      "modified": "2026-10-26T10:12:53.912426Z",
+      "relationship_type": "communicates-with",
+      "description": "O1 management",
+      "source_ref": "infrastructure--e73543c1-71e5-40bb-b471-7e4987937986",
+      "target_ref": "infrastructure--6e74d1e3-a7a8-4f85-b024-99f01734f04c",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--72c3f93c-9f1f-42f8-8402-2041b292fa78",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.912509Z",
+      "modified": "2026-10-26T10:12:53.912509Z",
+      "relationship_type": "communicates-with",
+      "description": "Open Fronthaul",
+      "source_ref": "infrastructure--6e74d1e3-a7a8-4f85-b024-99f01734f04c",
+      "target_ref": "infrastructure--076810b8-58f0-40f3-8af4-a6871f9688f6",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2cc21aa2-a06f-4400-950e-ed2393c6eba5",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.912594Z",
+      "modified": "2026-10-26T10:12:53.912594Z",
+      "relationship_type": "communicates-with",
+      "description": "F1-C",
+      "source_ref": "infrastructure--273139db-6486-4e8d-a953-e5524801ca76",
+      "target_ref": "infrastructure--6e74d1e3-a7a8-4f85-b024-99f01734f04c",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--97fbdc03-5508-4e94-9527-a27d584f148d",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.912675Z",
+      "modified": "2026-10-26T10:12:53.912675Z",
+      "relationship_type": "communicates-with",
+      "description": "E1",
+      "source_ref": "infrastructure--273139db-6486-4e8d-a953-e5524801ca76",
+      "target_ref": "infrastructure--6e50e611-0d5f-4f6f-9fe4-cffb354d4922",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--15f96718-ecb9-47bf-af13-c97b12eceffb",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.912758Z",
+      "modified": "2026-10-26T10:12:53.912758Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--e953f7ea-b0d2-4419-8abd-ad2dfee7f569",
+      "target_ref": "infrastructure--6e74d1e3-a7a8-4f85-b024-99f01734f04c",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7a85e715-4345-4607-aa2c-890e01233342",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.912854Z",
+      "modified": "2026-10-26T10:12:53.912854Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--e953f7ea-b0d2-4419-8abd-ad2dfee7f569",
+      "target_ref": "infrastructure--89a699c7-da8a-4cd3-98d7-0d1be3a2071e",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--383e7f32-6f28-4528-ab54-27fa72fd3f59",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.912942Z",
+      "modified": "2026-10-26T10:12:53.912942Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--dccf9159-3837-4042-a618-b3a1beefe1c9",
+      "target_ref": "software--79c4c485-a8d8-50a8-a1c5-281e2c3c73de",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--db9d6c78-a4d4-445a-9fdf-d98502005399",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913033Z",
+      "modified": "2026-10-26T10:12:53.913033Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--dccf9159-3837-4042-a618-b3a1beefe1c9",
+      "target_ref": "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b0a857a5-9ef7-4824-ae76-272155670e51",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.91312Z",
+      "modified": "2026-10-26T10:12:53.91312Z",
+      "relationship_type": "related-to",
+      "description": "trained on",
+      "source_ref": "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+      "target_ref": "infrastructure--68fff56e-cdf0-4968-8df0-7abc1ccefd5e",
+      "labels": [
+        "ai:rel:trained-on",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--58d44d1c-e390-426a-93ed-32665ad105e3",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.913207Z",
+      "modified": "2026-10-26T10:12:53.913207Z",
+      "relationship_type": "consists-of",
+      "source_ref": "infrastructure--6e74d1e3-a7a8-4f85-b024-99f01734f04c",
+      "target_ref": "infrastructure--7e862bad-059f-4a4a-86e8-fce75ad4d48c",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--659ed362-b678-4275-b218-f466763487ae",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.922017Z",
+      "modified": "2026-10-26T10:12:53.922017Z",
+      "relationship_type": "has",
+      "source_ref": "infrastructure--dccf9159-3837-4042-a618-b3a1beefe1c9",
+      "target_ref": "vulnerability--e10a2859-8fa0-4c35-a70d-e85035821208",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a54b9906-7f22-41fe-bff8-cd191819867b",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.92216Z",
+      "modified": "2026-10-26T10:12:53.92216Z",
+      "relationship_type": "targets",
+      "source_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "target_ref": "vulnerability--e10a2859-8fa0-4c35-a70d-e85035821208",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b72777b4-3664-48f6-b52e-9cd29fc93ef4",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.922264Z",
+      "modified": "2026-10-26T10:12:53.922264Z",
+      "relationship_type": "related-to",
+      "description": "targets interface",
+      "source_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "target_ref": "infrastructure--29ddc55e-148b-4b4d-bdb6-006141a34030",
+      "labels": [
+        "oran:rel:targets-interface",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--cd4c409c-ab76-4429-b8dc-93e94de451fd",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.922365Z",
+      "modified": "2026-10-26T10:12:53.922365Z",
+      "relationship_type": "related-to",
+      "description": "targets interface",
+      "source_ref": "attack-pattern--e8a6618c-d7f0-4e74-ba80-f13b8dbb03fd",
+      "target_ref": "infrastructure--054104fb-9739-4fcf-9723-095fb3660376",
+      "labels": [
+        "oran:rel:targets-interface",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8250c26e-7260-4695-b5c0-c903dfd38b35",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.922463Z",
+      "modified": "2026-10-26T10:12:53.922463Z",
+      "relationship_type": "related-to",
+      "description": "targets interface",
+      "source_ref": "attack-pattern--efd8aefd-80ce-4dfe-8d02-793011fd98c2",
+      "target_ref": "infrastructure--c7525935-11ac-4c65-9ae7-dbb380a130f8",
+      "labels": [
+        "oran:rel:targets-interface",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3d893aa5-ae56-4f07-962a-051278bf5107",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.92255Z",
+      "modified": "2026-10-26T10:12:53.92255Z",
+      "relationship_type": "related-to",
+      "description": "targets AI asset",
+      "source_ref": "attack-pattern--886f9e24-a525-4d16-9474-b59bd1fd87c7",
+      "target_ref": "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+      "labels": [
+        "ai:rel:targets-model",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a97bbd48-c515-4e34-be22-f85226994f7a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.922641Z",
+      "modified": "2026-10-26T10:12:53.922641Z",
+      "relationship_type": "related-to",
+      "description": "targets AI asset",
+      "source_ref": "attack-pattern--1296434e-869e-4454-b328-5b26b56be900",
+      "target_ref": "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+      "labels": [
+        "ai:rel:targets-model",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--354c167b-02d5-42e7-92ff-c42e0d194841",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.922728Z",
+      "modified": "2026-10-26T10:12:53.922728Z",
+      "relationship_type": "related-to",
+      "description": "targets interface",
+      "source_ref": "attack-pattern--6dc3b0d3-7329-4014-aec0-7d0fcbb8a223",
+      "target_ref": "infrastructure--88413a55-eb35-40a4-85f6-09eff3b3733b",
+      "labels": [
+        "oran:rel:targets-interface",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--f4b53de5-317d-4f6f-98a8-88e276021b86",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.922814Z",
+      "modified": "2026-10-26T10:12:53.922814Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--7622a9ad-8fce-4c4c-adc5-e2ba3ea73946",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4e1e02dc-98bf-40f3-8c02-2b580d2b37a2",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.922905Z",
+      "modified": "2026-10-26T10:12:53.922905Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--7622a9ad-8fce-4c4c-adc5-e2ba3ea73946",
+      "target_ref": "vulnerability--e10a2859-8fa0-4c35-a70d-e85035821208",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b369cccc-908a-4441-8e95-e87c4fb3ceac",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.922989Z",
+      "modified": "2026-10-26T10:12:53.922989Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--ad21d570-cac9-4be6-877b-db3b533c1a6e",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--e2cafcab-48e9-429c-a5b9-59f796b82b45",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.923071Z",
+      "modified": "2026-10-26T10:12:53.923071Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--c480e724-6625-49c4-817d-616fbe73216a",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3eb5fc6d-995d-42cd-9ffe-4fcba1ba4039",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.923963Z",
+      "modified": "2026-10-26T10:12:53.923963Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "incident--6e88e9cd-0774-41e4-aa39-f6b086ce4bb9",
+      "target_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9dc77ce8-8220-4c8f-b1af-20c08572531e",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.924058Z",
+      "modified": "2026-10-26T10:12:53.924058Z",
+      "relationship_type": "related-to",
+      "description": "suspected technique",
+      "source_ref": "incident--6e88e9cd-0774-41e4-aa39-f6b086ce4bb9",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8b707e64-b8e0-40f3-9072-0db928fc2473",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.924144Z",
+      "modified": "2026-10-26T10:12:53.924144Z",
+      "relationship_type": "related-to",
+      "description": "evidence",
+      "source_ref": "incident--6e88e9cd-0774-41e4-aa39-f6b086ce4bb9",
+      "target_ref": "observed-data--a9d0bfbb-2df0-4cab-8685-e78433649803",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--3af418f5-e5cf-4743-ab46-b49459fd7731",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.924931Z",
+      "modified": "2026-10-26T10:12:53.924931Z",
+      "name": "O1/O2 management-plane intrusion",
+      "labels": [
+        "oran:threat",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "O-RAN Alliance WG11 threat model",
+          "description": "map to threat identifier"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--beb3455f-a470-49af-abef-166f9db68f74",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.925058Z",
+      "modified": "2026-10-26T10:12:53.925058Z",
+      "name": "Conflicting or rogue xApp control actions",
+      "labels": [
+        "oran:threat",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--46751b9b-38bd-4d90-b4ef-05b4389d047a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.925137Z",
+      "modified": "2026-10-26T10:12:53.925137Z",
+      "name": "Model extraction or abuse through RIC APIs",
+      "labels": [
+        "ai:threat:extraction",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "MITRE ATLAS",
+          "description": "confirm technique ID"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--756fcfda-8c5e-4858-b3ed-2621d9840316",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.925242Z",
+      "modified": "2026-10-26T10:12:53.925242Z",
+      "name": "Bulk capture of encrypted O-RAN traffic (possible HNDL exposure)",
+      "description": "Behaviour, not a confirmed attack: bulk capture cannot establish future-decryption intent.",
+      "labels": [
+        "mbp:w8-testdata",
+        "pqc:threat:bulk-capture",
+        "finding:behaviour",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d163de8-faa8-48a3-a367-a4eabf001c7a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.925317Z",
+      "modified": "2026-10-26T10:12:53.925317Z",
+      "name": "Unapproved KPM monitor xApp build",
+      "pattern": "[software:name = 'kpimon-xapp' AND software:version = '0.0.9-unsigned']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-02T09:00:00Z",
+      "labels": [
+        "oran:indicator",
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 60,
+      "object_marking_refs": [
+        "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--53e00b11-33ca-43ad-bb6e-b0e83d523d57",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.92599Z",
+      "modified": "2026-10-26T10:12:53.92599Z",
+      "name": "Unexpected SCTP peer on E2 (2)",
+      "pattern": "[network-traffic:protocols[*] = 'sctp' AND network-traffic:src_ref.value = '198.51.100.24']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-02T09:00:00Z",
+      "labels": [
+        "oran:indicator",
+        "oran:interface:e2",
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 50,
+      "object_marking_refs": [
+        "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7adda4c3-60f6-45c3-bc64-b89ec3a55e2a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.926639Z",
+      "modified": "2026-10-26T10:12:53.926639Z",
+      "name": "Unexpected SCTP peer on E2 (3)",
+      "pattern": "[network-traffic:protocols[*] = 'sctp' AND network-traffic:src_ref.value = '198.51.100.25']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-02T09:00:00Z",
+      "labels": [
+        "oran:indicator",
+        "oran:interface:e2",
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 50,
+      "object_marking_refs": [
+        "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2706c6fc-d119-4339-9652-eed86049cc5c",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.927164Z",
+      "modified": "2026-10-26T10:12:53.927164Z",
+      "name": "Known-bad host contacting O-Cloud",
+      "pattern": "[ipv4-addr:value = '203.0.113.10']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-02T09:00:00Z",
+      "labels": [
+        "oran:indicator",
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 70,
+      "object_marking_refs": [
+        "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b54b62d-aca3-417d-ae30-0eb02a25b5b2",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.930873Z",
+      "modified": "2026-10-26T10:12:53.930873Z",
+      "name": "Rogue xApp update domain",
+      "pattern": "[domain-name:value = 'xapp-updates.example.net']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-02T09:00:00Z",
+      "labels": [
+        "oran:indicator",
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 70,
+      "object_marking_refs": [
+        "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f22a4a61-5507-4138-a225-05223ef0ed77",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.931454Z",
+      "modified": "2026-10-26T10:12:53.931454Z",
+      "name": "Rogue xApp package download URL",
+      "pattern": "[url:value = 'http://xapp-updates.example.net/ts-xapp-1.2.1.tar']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-02T09:00:00Z",
+      "labels": [
+        "oran:indicator",
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 70,
+      "object_marking_refs": [
+        "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38eb5f67-12b3-4aa5-8576-92b23a619ac1",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.931998Z",
+      "modified": "2026-10-26T10:12:53.931998Z",
+      "name": "Tampered xApp package file",
+      "pattern": "[file:hashes.'SHA-256' = 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-02T09:00:00Z",
+      "labels": [
+        "oran:indicator",
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 80,
+      "object_marking_refs": [
+        "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--70000fdd-2af0-44b2-8167-0fc637b51b23",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.933002Z",
+      "modified": "2026-10-26T10:12:53.933002Z",
+      "name": "Compromised xApp beacon domain",
+      "pattern": "[domain-name:value = 'ric-telemetry-sync.example.org']",
+      "pattern_type": "stix",
+      "pattern_version": "2.1",
+      "valid_from": "2026-11-02T09:00:00Z",
+      "labels": [
+        "oran:indicator",
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 60,
+      "object_marking_refs": [
+        "marking-definition--34098fce-860f-48ae-8e50-ebd3cc5e41da"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--76501dd5-2b18-4aec-8fbf-f4e4de06c49b",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.933974Z",
+      "modified": "2026-10-26T10:12:53.933974Z",
+      "name": "Sign A1 policies and enforce mutual TLS on A1",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--7f6e1ee7-31ce-4c69-a267-c57857cad61e",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.934061Z",
+      "modified": "2026-10-26T10:12:53.934061Z",
+      "name": "Dataset provenance checks and robust training for RIC models",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--de1888b6-9f91-4ece-b74b-9dac3c5cde2c",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.934131Z",
+      "modified": "2026-10-26T10:12:53.934131Z",
+      "name": "Enforce hybrid PQC key exchange on O1; disable classical-only fallback",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--247fc200-3ba0-53b5-b3fa-40958e35e60a",
+      "value": "198.51.100.24"
+    },
+    {
+      "type": "network-traffic",
+      "spec_version": "2.1",
+      "id": "network-traffic--a8eb8b2b-b950-55cd-9c23-4153e424d825",
+      "src_ref": "ipv4-addr--247fc200-3ba0-53b5-b3fa-40958e35e60a",
+      "dst_port": 443,
+      "protocols": [
+        "tcp",
+        "http"
+      ]
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--0ed6685d-8f88-4bb0-a290-075040f8a2f1",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.934586Z",
+      "modified": "2026-10-26T10:12:53.934586Z",
+      "first_observed": "2026-11-02T09:00:00Z",
+      "last_observed": "2026-11-02T09:00:00Z",
+      "number_observed": 1,
+      "object_refs": [
+        "ipv4-addr--247fc200-3ba0-53b5-b3fa-40958e35e60a",
+        "network-traffic--a8eb8b2b-b950-55cd-9c23-4153e424d825"
+      ],
+      "labels": [
+        "assertion:observed",
+        "source:telemetry:a1-policy-monitor",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "incident",
+      "spec_version": "2.1",
+      "id": "incident--45bbcdc9-034c-4e32-9f37-2a74b5ff5ae4",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.934737Z",
+      "modified": "2026-10-26T10:12:53.934737Z",
+      "name": "Unauthorised A1 policy update attempt",
+      "description": "Detector output; hypothesis until an analyst confirms it.",
+      "labels": [
+        "assertion:automated",
+        "source:detector:a1-policy-monitor@0.1",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 60
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--1c6bc64c-6688-46d3-ac30-efaddceb8133",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.934818Z",
+      "modified": "2026-10-26T10:12:53.934818Z",
+      "content": "Analyst judgment: policy change not in change log; treat as attack.",
+      "object_refs": [
+        "incident--45bbcdc9-034c-4e32-9f37-2a74b5ff5ae4"
+      ],
+      "labels": [
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--51f8f709-1b61-4f2b-a35f-923ca4e94ba5",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.934901Z",
+      "modified": "2026-10-26T10:12:53.934901Z",
+      "relationship_type": "related-to",
+      "description": "evidence",
+      "source_ref": "incident--45bbcdc9-034c-4e32-9f37-2a74b5ff5ae4",
+      "target_ref": "observed-data--0ed6685d-8f88-4bb0-a290-075040f8a2f1",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a8838beb-c6ff-49be-bec1-26414bddc091",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.935001Z",
+      "modified": "2026-10-26T10:12:53.935001Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "incident--45bbcdc9-034c-4e32-9f37-2a74b5ff5ae4",
+      "target_ref": "infrastructure--054104fb-9739-4fcf-9723-095fb3660376",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--61f930ac-4c8e-4e25-bbe7-97b6690e304d",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.935088Z",
+      "modified": "2026-10-26T10:12:53.935088Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "incident--45bbcdc9-034c-4e32-9f37-2a74b5ff5ae4",
+      "target_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a3c35c00-7ba2-4da1-974e-3c89c28a41d9",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.935177Z",
+      "modified": "2026-10-26T10:12:53.935177Z",
+      "relationship_type": "related-to",
+      "description": "suspected technique",
+      "source_ref": "incident--45bbcdc9-034c-4e32-9f37-2a74b5ff5ae4",
+      "target_ref": "attack-pattern--e8a6618c-d7f0-4e74-ba80-f13b8dbb03fd",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "sighting",
+      "spec_version": "2.1",
+      "id": "sighting--f151c91d-60d5-4f7f-8856-278d32c02f25",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.935262Z",
+      "modified": "2026-10-26T10:12:53.935262Z",
+      "sighting_of_ref": "indicator--53e00b11-33ca-43ad-bb6e-b0e83d523d57",
+      "observed_data_refs": [
+        "observed-data--0ed6685d-8f88-4bb0-a290-075040f8a2f1"
+      ],
+      "where_sighted_refs": [
+        "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0"
+      ],
+      "labels": [
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "file",
+      "spec_version": "2.1",
+      "id": "file--979bc779-fc77-55f5-a1af-d47abf4272bb",
+      "hashes": {
+        "SHA-256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "size": 1048576,
+      "name": "kpm_batch_2026-10-24.parquet"
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--b4692a82-c74b-4f41-bd5b-15395e4a8c11",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.935549Z",
+      "modified": "2026-10-26T10:12:53.935549Z",
+      "first_observed": "2026-11-02T09:00:00Z",
+      "last_observed": "2026-11-02T09:00:00Z",
+      "number_observed": 1,
+      "object_refs": [
+        "file--979bc779-fc77-55f5-a1af-d47abf4272bb"
+      ],
+      "labels": [
+        "assertion:observed",
+        "source:telemetry:data-drift-detector",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "incident",
+      "spec_version": "2.1",
+      "id": "incident--618a183b-6ae0-4821-bc50-e6f2b400dd8f",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.935673Z",
+      "modified": "2026-10-26T10:12:53.935673Z",
+      "name": "Suspected poisoning of KPM training data",
+      "description": "Detector output; hypothesis until an analyst confirms it.",
+      "labels": [
+        "assertion:automated",
+        "source:detector:data-drift-detector@0.1",
+        "ai:incident",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 45
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--d7d3b7b3-d480-4632-8349-bceae7fccd82",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.935747Z",
+      "modified": "2026-10-26T10:12:53.935747Z",
+      "content": "Analyst judgment: drift explained in part by a new cell; keep under review.",
+      "object_refs": [
+        "incident--618a183b-6ae0-4821-bc50-e6f2b400dd8f"
+      ],
+      "labels": [
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--39b60a40-828c-45f4-a319-4a64d50df2a4",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.93583Z",
+      "modified": "2026-10-26T10:12:53.93583Z",
+      "relationship_type": "related-to",
+      "description": "evidence",
+      "source_ref": "incident--618a183b-6ae0-4821-bc50-e6f2b400dd8f",
+      "target_ref": "observed-data--b4692a82-c74b-4f41-bd5b-15395e4a8c11",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7dffaf57-afc1-4311-b75e-d4b078186cb6",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.935978Z",
+      "modified": "2026-10-26T10:12:53.935978Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "incident--618a183b-6ae0-4821-bc50-e6f2b400dd8f",
+      "target_ref": "infrastructure--68fff56e-cdf0-4968-8df0-7abc1ccefd5e",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--382da3d1-5f89-4fad-b84e-d262d45e093a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.936071Z",
+      "modified": "2026-10-26T10:12:53.936071Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "incident--618a183b-6ae0-4821-bc50-e6f2b400dd8f",
+      "target_ref": "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--418fef89-5558-4fc8-a44d-2e75c37924ba",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.936157Z",
+      "modified": "2026-10-26T10:12:53.936157Z",
+      "relationship_type": "related-to",
+      "description": "suspected technique",
+      "source_ref": "incident--618a183b-6ae0-4821-bc50-e6f2b400dd8f",
+      "target_ref": "attack-pattern--886f9e24-a525-4d16-9474-b59bd1fd87c7",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--343cfef0-1cbe-5ba8-bb9d-46fc7fdf5233",
+      "value": "10.0.0.10"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--34513863-b5ff-585d-a262-a952b9c7bf8f",
+      "value": "10.0.0.21"
+    },
+    {
+      "type": "network-traffic",
+      "spec_version": "2.1",
+      "id": "network-traffic--003a8aea-78fc-5292-aa48-c7c55d5d0936",
+      "src_ref": "ipv4-addr--343cfef0-1cbe-5ba8-bb9d-46fc7fdf5233",
+      "dst_ref": "ipv4-addr--34513863-b5ff-585d-a262-a952b9c7bf8f",
+      "dst_port": 830,
+      "protocols": [
+        "tcp",
+        "tls"
+      ]
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--8baf7b97-b154-42cc-9f94-2398b0b9f197",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.936593Z",
+      "modified": "2026-10-26T10:12:53.936593Z",
+      "first_observed": "2026-11-02T09:00:00Z",
+      "last_observed": "2026-11-02T09:00:00Z",
+      "number_observed": 1,
+      "object_refs": [
+        "ipv4-addr--343cfef0-1cbe-5ba8-bb9d-46fc7fdf5233",
+        "ipv4-addr--34513863-b5ff-585d-a262-a952b9c7bf8f",
+        "network-traffic--003a8aea-78fc-5292-aa48-c7c55d5d0936"
+      ],
+      "labels": [
+        "assertion:observed",
+        "source:telemetry:crypto-posture-monitor",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "incident",
+      "spec_version": "2.1",
+      "id": "incident--3dab2d2f-266e-4c5d-b03f-5903b8d320de",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.936724Z",
+      "modified": "2026-10-26T10:12:53.936724Z",
+      "name": "Classical-only key exchange negotiated on O1",
+      "description": "Detector output; hypothesis until an analyst confirms it.",
+      "labels": [
+        "assertion:automated",
+        "source:detector:crypto-posture-monitor@0.1",
+        "pqc:incident",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 70
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--d20bc30b-7dcc-4b6d-be6d-912bf47fea7d",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.936815Z",
+      "modified": "2026-10-26T10:12:53.936815Z",
+      "content": "Analyst judgment: fallback caused by legacy O-DU firmware; schedule upgrade.",
+      "object_refs": [
+        "incident--3dab2d2f-266e-4c5d-b03f-5903b8d320de"
+      ],
+      "labels": [
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--90b2e67e-2ed6-4374-b3ba-51bfcd90dad3",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.936902Z",
+      "modified": "2026-10-26T10:12:53.936902Z",
+      "relationship_type": "related-to",
+      "description": "evidence",
+      "source_ref": "incident--3dab2d2f-266e-4c5d-b03f-5903b8d320de",
+      "target_ref": "observed-data--8baf7b97-b154-42cc-9f94-2398b0b9f197",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4fc943dc-a421-4ed9-9d1c-75098c9693b9",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937015Z",
+      "modified": "2026-10-26T10:12:53.937015Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "incident--3dab2d2f-266e-4c5d-b03f-5903b8d320de",
+      "target_ref": "infrastructure--88413a55-eb35-40a4-85f6-09eff3b3733b",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bb81061c-a7cc-4622-9225-405cf8be5ca7",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937102Z",
+      "modified": "2026-10-26T10:12:53.937102Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "incident--3dab2d2f-266e-4c5d-b03f-5903b8d320de",
+      "target_ref": "infrastructure--7e862bad-059f-4a4a-86e8-fce75ad4d48c",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9490d979-7517-47bd-a99a-aa8dd729afd6",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937189Z",
+      "modified": "2026-10-26T10:12:53.937189Z",
+      "relationship_type": "related-to",
+      "description": "suspected technique",
+      "source_ref": "incident--3dab2d2f-266e-4c5d-b03f-5903b8d320de",
+      "target_ref": "attack-pattern--6dc3b0d3-7329-4014-aec0-7d0fcbb8a223",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--729ead37-df39-457b-93f8-100f28bcc25e",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937273Z",
+      "modified": "2026-10-26T10:12:53.937273Z",
+      "relationship_type": "related-to",
+      "description": "suspected technique",
+      "source_ref": "incident--3dab2d2f-266e-4c5d-b03f-5903b8d320de",
+      "target_ref": "attack-pattern--756fcfda-8c5e-4858-b3ed-2621d9840316",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--88b1768a-9572-5c6e-96a8-54fa60402f71",
+      "value": "xapp-updates.example.net"
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--c300d7b6-7041-41f1-89a5-28395614253e",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937435Z",
+      "modified": "2026-10-26T10:12:53.937435Z",
+      "first_observed": "2026-11-02T09:00:00Z",
+      "last_observed": "2026-11-02T09:00:00Z",
+      "number_observed": 1,
+      "object_refs": [
+        "domain-name--88b1768a-9572-5c6e-96a8-54fa60402f71"
+      ],
+      "labels": [
+        "assertion:observed",
+        "source:telemetry:dns-monitor",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "incident",
+      "spec_version": "2.1",
+      "id": "incident--87614aed-89fd-4972-a67d-2671c712f2b4",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937557Z",
+      "modified": "2026-10-26T10:12:53.937557Z",
+      "name": "O-Cloud host resolved rogue xApp update domain",
+      "description": "Detector output; hypothesis until an analyst confirms it.",
+      "labels": [
+        "assertion:automated",
+        "source:detector:dns-monitor@0.1",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "confidence": 65
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--a6d103cd-3c67-48db-8df9-8e4eec5a0000",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937635Z",
+      "modified": "2026-10-26T10:12:53.937635Z",
+      "content": "Analyst judgment: confirmed; block domain and re-verify xApp image.",
+      "object_refs": [
+        "incident--87614aed-89fd-4972-a67d-2671c712f2b4"
+      ],
+      "labels": [
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--9ea2f909-b3d0-441e-84f7-5a71463daa14",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937718Z",
+      "modified": "2026-10-26T10:12:53.937718Z",
+      "relationship_type": "related-to",
+      "description": "evidence",
+      "source_ref": "incident--87614aed-89fd-4972-a67d-2671c712f2b4",
+      "target_ref": "observed-data--c300d7b6-7041-41f1-89a5-28395614253e",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--8a231828-50f5-4908-a6ed-df443ec85268",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937808Z",
+      "modified": "2026-10-26T10:12:53.937808Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "incident--87614aed-89fd-4972-a67d-2671c712f2b4",
+      "target_ref": "infrastructure--243d2185-3667-4e6d-a748-ffc7863115d5",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a37c2abc-3a8d-497f-9045-a92b2cd09c42",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937894Z",
+      "modified": "2026-10-26T10:12:53.937894Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "incident--87614aed-89fd-4972-a67d-2671c712f2b4",
+      "target_ref": "infrastructure--dccf9159-3837-4042-a618-b3a1beefe1c9",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d05de053-f57c-4114-ad6d-15908d9bb4e8",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.937981Z",
+      "modified": "2026-10-26T10:12:53.937981Z",
+      "relationship_type": "related-to",
+      "description": "suspected technique",
+      "source_ref": "incident--87614aed-89fd-4972-a67d-2671c712f2b4",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "sighting",
+      "spec_version": "2.1",
+      "id": "sighting--9c672719-eb4c-4019-82d6-431422d37cb4",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.938069Z",
+      "modified": "2026-10-26T10:12:53.938069Z",
+      "sighting_of_ref": "indicator--1b54b62d-aca3-417d-ae30-0eb02a25b5b2",
+      "observed_data_refs": [
+        "observed-data--c300d7b6-7041-41f1-89a5-28395614253e"
+      ],
+      "where_sighted_refs": [
+        "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0"
+      ],
+      "labels": [
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--91614531-1595-494c-952b-b67d3782b417",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.93817Z",
+      "modified": "2026-10-26T10:12:53.93817Z",
+      "relationship_type": "related-to",
+      "description": "targets interface",
+      "source_ref": "attack-pattern--756fcfda-8c5e-4858-b3ed-2621d9840316",
+      "target_ref": "infrastructure--88413a55-eb35-40a4-85f6-09eff3b3733b",
+      "labels": [
+        "oran:rel:targets-interface",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1b0951d5-0573-4d6a-8695-9fa5f44c2fcb",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.93826Z",
+      "modified": "2026-10-26T10:12:53.93826Z",
+      "relationship_type": "related-to",
+      "description": "targets interface",
+      "source_ref": "attack-pattern--3af418f5-e5cf-4743-ab46-b49459fd7731",
+      "target_ref": "infrastructure--88413a55-eb35-40a4-85f6-09eff3b3733b",
+      "labels": [
+        "oran:rel:targets-interface",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2a13cbd3-b2a2-46ef-8a98-4b29c98950e4",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.938348Z",
+      "modified": "2026-10-26T10:12:53.938348Z",
+      "relationship_type": "related-to",
+      "description": "targets component",
+      "source_ref": "attack-pattern--beb3455f-a470-49af-abef-166f9db68f74",
+      "target_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "labels": [
+        "oran:rel:targets-component",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--55a60600-bd44-43ee-9ffc-b139c3440cde",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.938436Z",
+      "modified": "2026-10-26T10:12:53.938436Z",
+      "relationship_type": "related-to",
+      "description": "targets AI asset",
+      "source_ref": "attack-pattern--46751b9b-38bd-4d90-b4ef-05b4389d047a",
+      "target_ref": "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+      "labels": [
+        "ai:rel:targets-model",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1eba280c-0f5a-44b0-a101-e9fc778d3886",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.93852Z",
+      "modified": "2026-10-26T10:12:53.93852Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--76501dd5-2b18-4aec-8fbf-f4e4de06c49b",
+      "target_ref": "attack-pattern--e8a6618c-d7f0-4e74-ba80-f13b8dbb03fd",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--628eb506-52f3-4644-8a73-59ed729cd3c7",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.938604Z",
+      "modified": "2026-10-26T10:12:53.938604Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--7f6e1ee7-31ce-4c69-a267-c57857cad61e",
+      "target_ref": "attack-pattern--886f9e24-a525-4d16-9474-b59bd1fd87c7",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--26d19819-2e83-4afe-a26e-5ae8d0ba16ea",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.938684Z",
+      "modified": "2026-10-26T10:12:53.938684Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--de1888b6-9f91-4ece-b74b-9dac3c5cde2c",
+      "target_ref": "attack-pattern--6dc3b0d3-7329-4014-aec0-7d0fcbb8a223",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ca9e0979-57e7-41c6-8962-57751677331a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.938765Z",
+      "modified": "2026-10-26T10:12:53.938765Z",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--de1888b6-9f91-4ece-b74b-9dac3c5cde2c",
+      "target_ref": "attack-pattern--756fcfda-8c5e-4858-b3ed-2621d9840316",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b7c88525-9c07-4d42-a7e9-d16ca0d629ff",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.938849Z",
+      "modified": "2026-10-26T10:12:53.938849Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--3d163de8-faa8-48a3-a367-a4eabf001c7a",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--466a8794-85ed-4ae4-9c79-2772ba679329",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.938932Z",
+      "modified": "2026-10-26T10:12:53.938932Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--53e00b11-33ca-43ad-bb6e-b0e83d523d57",
+      "target_ref": "attack-pattern--e8a6618c-d7f0-4e74-ba80-f13b8dbb03fd",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--400f0b5c-7d89-4276-a5dd-d61b4d456086",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.939011Z",
+      "modified": "2026-10-26T10:12:53.939011Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--7adda4c3-60f6-45c3-bc64-b89ec3a55e2a",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--045bfa41-7e70-4084-b477-067db7046bdd",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.939089Z",
+      "modified": "2026-10-26T10:12:53.939089Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--2706c6fc-d119-4339-9652-eed86049cc5c",
+      "target_ref": "attack-pattern--3af418f5-e5cf-4743-ab46-b49459fd7731",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--42c3b3c7-cabe-43b6-b117-70aa737a8f83",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.939173Z",
+      "modified": "2026-10-26T10:12:53.939173Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--1b54b62d-aca3-417d-ae30-0eb02a25b5b2",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--d8b178f1-9854-46a7-84a6-7024a78425a3",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.939254Z",
+      "modified": "2026-10-26T10:12:53.939254Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--f22a4a61-5507-4138-a225-05223ef0ed77",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4e745a7b-1793-4a4b-9c31-e69233584e7a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.939336Z",
+      "modified": "2026-10-26T10:12:53.939336Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--38eb5f67-12b3-4aa5-8576-92b23a619ac1",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--5c9ad6a9-264f-4cc4-8e52-0d88be07a127",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.939416Z",
+      "modified": "2026-10-26T10:12:53.939416Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--70000fdd-2af0-44b2-8167-0fc637b51b23",
+      "target_ref": "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "report",
+      "spec_version": "2.1",
+      "id": "report--7a367730-7bed-4d9b-9031-693bdbde690c",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-10-26T10:12:53.945373Z",
+      "modified": "2026-10-26T10:12:53.945373Z",
+      "name": "MBP CTI test dataset v1.1 (W9 corrections)",
+      "report_types": [
+        "threat-report"
+      ],
+      "published": "2026-11-02T09:00:00Z",
+      "object_refs": [
+        "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+        "infrastructure--e73543c1-71e5-40bb-b471-7e4987937986",
+        "infrastructure--a1f8ad60-5e94-40eb-9879-f49199ba2790",
+        "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+        "infrastructure--273139db-6486-4e8d-a953-e5524801ca76",
+        "infrastructure--6e50e611-0d5f-4f6f-9fe4-cffb354d4922",
+        "infrastructure--6e74d1e3-a7a8-4f85-b024-99f01734f04c",
+        "infrastructure--076810b8-58f0-40f3-8af4-a6871f9688f6",
+        "infrastructure--243d2185-3667-4e6d-a748-ffc7863115d5",
+        "infrastructure--dccf9159-3837-4042-a618-b3a1beefe1c9",
+        "infrastructure--9530b9f9-e116-4924-a12f-20203d7572b0",
+        "infrastructure--e953f7ea-b0d2-4419-8abd-ad2dfee7f569",
+        "infrastructure--89a699c7-da8a-4cd3-98d7-0d1be3a2071e",
+        "infrastructure--29ddc55e-148b-4b4d-bdb6-006141a34030",
+        "infrastructure--054104fb-9739-4fcf-9723-095fb3660376",
+        "infrastructure--88413a55-eb35-40a4-85f6-09eff3b3733b",
+        "infrastructure--c7525935-11ac-4c65-9ae7-dbb380a130f8",
+        "software--79c4c485-a8d8-50a8-a1c5-281e2c3c73de",
+        "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+        "infrastructure--68fff56e-cdf0-4968-8df0-7abc1ccefd5e",
+        "infrastructure--7e862bad-059f-4a4a-86e8-fce75ad4d48c",
+        "vulnerability--e10a2859-8fa0-4c35-a70d-e85035821208",
+        "attack-pattern--58a0dcc5-07e1-48b3-8e42-96aec4430041",
+        "attack-pattern--e8a6618c-d7f0-4e74-ba80-f13b8dbb03fd",
+        "attack-pattern--efd8aefd-80ce-4dfe-8d02-793011fd98c2",
+        "attack-pattern--886f9e24-a525-4d16-9474-b59bd1fd87c7",
+        "attack-pattern--1296434e-869e-4454-b328-5b26b56be900",
+        "attack-pattern--6dc3b0d3-7329-4014-aec0-7d0fcbb8a223",
+        "course-of-action--7622a9ad-8fce-4c4c-adc5-e2ba3ea73946",
+        "indicator--ad21d570-cac9-4be6-877b-db3b533c1a6e",
+        "indicator--c480e724-6625-49c4-817d-616fbe73216a",
+        "ipv4-addr--cec0294c-86c8-52cc-8448-ba43593736df",
+        "network-traffic--deb2fa51-39ae-5f2c-9a2e-235bc058e4c8",
+        "observed-data--a9d0bfbb-2df0-4cab-8685-e78433649803",
+        "incident--6e88e9cd-0774-41e4-aa39-f6b086ce4bb9",
+        "sighting--c56973d0-9f35-4ef8-9192-8393a304f9cf",
+        "note--cc2fd49c-be49-4f82-bd7b-b131167b56c1",
+        "relationship--316aca11-8fe0-41cc-9a3d-d4791b151363",
+        "relationship--6e38d31a-78b1-483a-959b-808a635fc1bb",
+        "relationship--cb7411cd-1740-43d6-99eb-e7f84502b327",
+        "relationship--12b043d3-ea38-4583-bca2-359bf7f6a9ef",
+        "relationship--223a7d74-0410-4330-96aa-bd7b58acbc53",
+        "relationship--1f73d83a-8326-417d-8cc0-0b19535fcfbf",
+        "relationship--775138e0-7048-4be6-95b0-74dbe1493955",
+        "relationship--21f67f65-7568-4d2d-876d-6585bc4f7fd9",
+        "relationship--04a5f73b-e3a6-4eec-8803-e2f32ddd35b8",
+        "relationship--7b97cbc6-6cff-4d75-a5f8-e6ae43e40af8",
+        "relationship--5dd9894c-83f2-4530-a731-860b3763913a",
+        "relationship--46f76ca1-0f93-462b-9294-c25aba3f707d",
+        "relationship--72c3f93c-9f1f-42f8-8402-2041b292fa78",
+        "relationship--2cc21aa2-a06f-4400-950e-ed2393c6eba5",
+        "relationship--97fbdc03-5508-4e94-9527-a27d584f148d",
+        "relationship--15f96718-ecb9-47bf-af13-c97b12eceffb",
+        "relationship--7a85e715-4345-4607-aa2c-890e01233342",
+        "relationship--383e7f32-6f28-4528-ab54-27fa72fd3f59",
+        "relationship--db9d6c78-a4d4-445a-9fdf-d98502005399",
+        "relationship--b0a857a5-9ef7-4824-ae76-272155670e51",
+        "relationship--58d44d1c-e390-426a-93ed-32665ad105e3",
+        "relationship--659ed362-b678-4275-b218-f466763487ae",
+        "relationship--a54b9906-7f22-41fe-bff8-cd191819867b",
+        "relationship--b72777b4-3664-48f6-b52e-9cd29fc93ef4",
+        "relationship--cd4c409c-ab76-4429-b8dc-93e94de451fd",
+        "relationship--8250c26e-7260-4695-b5c0-c903dfd38b35",
+        "relationship--3d893aa5-ae56-4f07-962a-051278bf5107",
+        "relationship--a97bbd48-c515-4e34-be22-f85226994f7a",
+        "relationship--354c167b-02d5-42e7-92ff-c42e0d194841",
+        "relationship--f4b53de5-317d-4f6f-98a8-88e276021b86",
+        "relationship--4e1e02dc-98bf-40f3-8c02-2b580d2b37a2",
+        "relationship--b369cccc-908a-4441-8e95-e87c4fb3ceac",
+        "relationship--e2cafcab-48e9-429c-a5b9-59f796b82b45",
+        "relationship--3eb5fc6d-995d-42cd-9ffe-4fcba1ba4039",
+        "relationship--9dc77ce8-8220-4c8f-b1af-20c08572531e",
+        "relationship--8b707e64-b8e0-40f3-9072-0db928fc2473",
+        "attack-pattern--3af418f5-e5cf-4743-ab46-b49459fd7731",
+        "attack-pattern--beb3455f-a470-49af-abef-166f9db68f74",
+        "attack-pattern--46751b9b-38bd-4d90-b4ef-05b4389d047a",
+        "attack-pattern--756fcfda-8c5e-4858-b3ed-2621d9840316",
+        "indicator--3d163de8-faa8-48a3-a367-a4eabf001c7a",
+        "indicator--53e00b11-33ca-43ad-bb6e-b0e83d523d57",
+        "indicator--7adda4c3-60f6-45c3-bc64-b89ec3a55e2a",
+        "indicator--2706c6fc-d119-4339-9652-eed86049cc5c",
+        "indicator--1b54b62d-aca3-417d-ae30-0eb02a25b5b2",
+        "indicator--f22a4a61-5507-4138-a225-05223ef0ed77",
+        "indicator--38eb5f67-12b3-4aa5-8576-92b23a619ac1",
+        "indicator--70000fdd-2af0-44b2-8167-0fc637b51b23",
+        "course-of-action--76501dd5-2b18-4aec-8fbf-f4e4de06c49b",
+        "course-of-action--7f6e1ee7-31ce-4c69-a267-c57857cad61e",
+        "course-of-action--de1888b6-9f91-4ece-b74b-9dac3c5cde2c",
+        "ipv4-addr--247fc200-3ba0-53b5-b3fa-40958e35e60a",
+        "network-traffic--a8eb8b2b-b950-55cd-9c23-4153e424d825",
+        "observed-data--0ed6685d-8f88-4bb0-a290-075040f8a2f1",
+        "incident--45bbcdc9-034c-4e32-9f37-2a74b5ff5ae4",
+        "note--1c6bc64c-6688-46d3-ac30-efaddceb8133",
+        "relationship--51f8f709-1b61-4f2b-a35f-923ca4e94ba5",
+        "relationship--a8838beb-c6ff-49be-bec1-26414bddc091",
+        "relationship--61f930ac-4c8e-4e25-bbe7-97b6690e304d",
+        "relationship--a3c35c00-7ba2-4da1-974e-3c89c28a41d9",
+        "sighting--f151c91d-60d5-4f7f-8856-278d32c02f25",
+        "file--979bc779-fc77-55f5-a1af-d47abf4272bb",
+        "observed-data--b4692a82-c74b-4f41-bd5b-15395e4a8c11",
+        "incident--618a183b-6ae0-4821-bc50-e6f2b400dd8f",
+        "note--d7d3b7b3-d480-4632-8349-bceae7fccd82",
+        "relationship--39b60a40-828c-45f4-a319-4a64d50df2a4",
+        "relationship--7dffaf57-afc1-4311-b75e-d4b078186cb6",
+        "relationship--382da3d1-5f89-4fad-b84e-d262d45e093a",
+        "relationship--418fef89-5558-4fc8-a44d-2e75c37924ba",
+        "ipv4-addr--343cfef0-1cbe-5ba8-bb9d-46fc7fdf5233",
+        "ipv4-addr--34513863-b5ff-585d-a262-a952b9c7bf8f",
+        "network-traffic--003a8aea-78fc-5292-aa48-c7c55d5d0936",
+        "observed-data--8baf7b97-b154-42cc-9f94-2398b0b9f197",
+        "incident--3dab2d2f-266e-4c5d-b03f-5903b8d320de",
+        "note--d20bc30b-7dcc-4b6d-be6d-912bf47fea7d",
+        "relationship--90b2e67e-2ed6-4374-b3ba-51bfcd90dad3",
+        "relationship--4fc943dc-a421-4ed9-9d1c-75098c9693b9",
+        "relationship--bb81061c-a7cc-4622-9225-405cf8be5ca7",
+        "relationship--9490d979-7517-47bd-a99a-aa8dd729afd6",
+        "relationship--729ead37-df39-457b-93f8-100f28bcc25e",
+        "domain-name--88b1768a-9572-5c6e-96a8-54fa60402f71",
+        "observed-data--c300d7b6-7041-41f1-89a5-28395614253e",
+        "incident--87614aed-89fd-4972-a67d-2671c712f2b4",
+        "note--a6d103cd-3c67-48db-8df9-8e4eec5a0000",
+        "relationship--9ea2f909-b3d0-441e-84f7-5a71463daa14",
+        "relationship--8a231828-50f5-4908-a6ed-df443ec85268",
+        "relationship--a37c2abc-3a8d-497f-9045-a92b2cd09c42",
+        "relationship--d05de053-f57c-4114-ad6d-15908d9bb4e8",
+        "sighting--9c672719-eb4c-4019-82d6-431422d37cb4",
+        "relationship--91614531-1595-494c-952b-b67d3782b417",
+        "relationship--1b0951d5-0573-4d6a-8695-9fa5f44c2fcb",
+        "relationship--2a13cbd3-b2a2-46ef-8a98-4b29c98950e4",
+        "relationship--55a60600-bd44-43ee-9ffc-b139c3440cde",
+        "relationship--1eba280c-0f5a-44b0-a101-e9fc778d3886",
+        "relationship--628eb506-52f3-4644-8a73-59ed729cd3c7",
+        "relationship--26d19819-2e83-4afe-a26e-5ae8d0ba16ea",
+        "relationship--ca9e0979-57e7-41c6-8962-57751677331a",
+        "relationship--b7c88525-9c07-4d42-a7e9-d16ca0d629ff",
+        "relationship--466a8794-85ed-4ae4-9c79-2772ba679329",
+        "relationship--400f0b5c-7d89-4276-a5dd-d61b4d456086",
+        "relationship--045bfa41-7e70-4084-b477-067db7046bdd",
+        "relationship--42c3b3c7-cabe-43b6-b117-70aa737a8f83",
+        "relationship--d8b178f1-9854-46a7-84a6-7024a78425a3",
+        "relationship--4e745a7b-1793-4a4b-9c31-e69233584e7a",
+        "relationship--5c9ad6a9-264f-4cc4-8e52-0d88be07a127",
+        "x509-certificate--6c05f3a3-b6ac-4c99-b1d3-2f03b385e1bb",
+        "observed-data--4f0d0a9e-67c8-48fc-b275-56d74d509e8a",
+        "note--ac42f4e8-df5f-45ce-bb64-62f5cef4e96c",
+        "relationship--628599a4-75e5-4f30-9f07-cbefb10a8366",
+        "x509-certificate--dbd79442-3b57-48e8-85bc-fe7638ad30a3",
+        "observed-data--aace209d-75d4-4842-9891-08112ffe430e",
+        "note--9cd6e347-1d63-4e47-807c-a50eb4bc84de",
+        "relationship--c6cec47f-bd5c-4b14-bc07-94e755cca48b",
+        "attack-pattern--9a275aeb-9b20-4282-832a-d1ea922d3c4a",
+        "relationship--b59a5f96-3587-44ad-af14-65fd1bd04491",
+        "attack-pattern--4f2145ef-c8e7-46a7-adf6-a1baf52fdfce",
+        "relationship--77f2c227-14a5-409e-a6fa-6cd8958ef69e",
+        "attack-pattern--779ac88b-207d-41ce-b4ef-26140145619d",
+        "relationship--465fd388-b005-47af-8d7e-2f34612a4677",
+        "attack-pattern--3c766651-2144-47ec-a485-175a15983c1c",
+        "relationship--89c8d585-1ee0-49b3-99f8-f9fe73e00290",
+        "attack-pattern--753f06f6-f0a0-421c-bb72-874c64fb4037",
+        "relationship--548c1f3c-85e4-45a9-b712-2426189723a9",
+        "attack-pattern--020fe844-cd89-4c80-9372-24498229434b",
+        "relationship--4cb6b338-a1a9-4154-9bd3-d598666d9c81",
+        "attack-pattern--e98fed02-9737-4356-953c-c3201c11330c",
+        "relationship--16462969-388c-4afc-b822-c6ace0e78421"
+      ],
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "x509-certificate",
+      "spec_version": "2.1",
+      "id": "x509-certificate--6c05f3a3-b6ac-4c99-b1d3-2f03b385e1bb",
+      "validity_not_after": "2031-01-01T00:00:00Z",
+      "subject": "CN=o1-test.lab.example",
+      "subject_public_key_algorithm": "id-ecPublicKey"
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--4f0d0a9e-67c8-48fc-b275-56d74d509e8a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.935197Z",
+      "modified": "2026-11-23T08:14:11.935197Z",
+      "first_observed": "2026-11-20T09:00:00Z",
+      "last_observed": "2026-11-20T09:00:00Z",
+      "number_observed": 1,
+      "object_refs": [
+        "x509-certificate--6c05f3a3-b6ac-4c99-b1d3-2f03b385e1bb"
+      ],
+      "labels": [
+        "assertion:observed",
+        "source:inventory:crypto-scan",
+        "pqc:posture:classical-long-lived",
+        "finding:posture",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--ac42f4e8-df5f-45ce-bb64-62f5cef4e96c",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.935948Z",
+      "modified": "2026-11-23T08:14:11.935948Z",
+      "content": "Posture finding, not an attack: classical (id-ecPublicKey) certificate on the O1 termination valid beyond 2030; raises priority of downgrade or bulk-capture findings on this asset.",
+      "object_refs": [
+        "observed-data--4f0d0a9e-67c8-48fc-b275-56d74d509e8a"
+      ],
+      "labels": [
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--628599a4-75e5-4f30-9f07-cbefb10a8366",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.936367Z",
+      "modified": "2026-11-23T08:14:11.936367Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "observed-data--4f0d0a9e-67c8-48fc-b275-56d74d509e8a",
+      "target_ref": "infrastructure--88413a55-eb35-40a4-85f6-09eff3b3733b",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "x509-certificate",
+      "spec_version": "2.1",
+      "id": "x509-certificate--dbd79442-3b57-48e8-85bc-fe7638ad30a3",
+      "validity_not_after": "2031-01-01T00:00:00Z",
+      "subject": "CN=a1-test.lab.example",
+      "subject_public_key_algorithm": "rsaEncryption"
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--aace209d-75d4-4842-9891-08112ffe430e",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.936887Z",
+      "modified": "2026-11-23T08:14:11.936887Z",
+      "first_observed": "2026-11-20T09:00:00Z",
+      "last_observed": "2026-11-20T09:00:00Z",
+      "number_observed": 1,
+      "object_refs": [
+        "x509-certificate--dbd79442-3b57-48e8-85bc-fe7638ad30a3"
+      ],
+      "labels": [
+        "assertion:observed",
+        "source:inventory:crypto-scan",
+        "pqc:posture:classical-long-lived",
+        "finding:posture",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "note",
+      "spec_version": "2.1",
+      "id": "note--9cd6e347-1d63-4e47-807c-a50eb4bc84de",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.937073Z",
+      "modified": "2026-11-23T08:14:11.937073Z",
+      "content": "Posture finding, not an attack: classical (rsaEncryption) certificate on the A1 termination valid beyond 2030; raises priority of downgrade or bulk-capture findings on this asset.",
+      "object_refs": [
+        "observed-data--aace209d-75d4-4842-9891-08112ffe430e"
+      ],
+      "labels": [
+        "assertion:analytic",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--c6cec47f-bd5c-4b14-bc07-94e755cca48b",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.937357Z",
+      "modified": "2026-11-23T08:14:11.937357Z",
+      "relationship_type": "related-to",
+      "description": "affected asset",
+      "source_ref": "observed-data--aace209d-75d4-4842-9891-08112ffe430e",
+      "target_ref": "infrastructure--054104fb-9739-4fcf-9723-095fb3660376",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--9a275aeb-9b20-4282-832a-d1ea922d3c4a",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.937575Z",
+      "modified": "2026-11-23T08:14:11.937575Z",
+      "name": "Backdoored or trojaned RIC model",
+      "labels": [
+        "ai:threat:backdoor",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "MITRE ATLAS",
+          "description": "Backdoor ML Model (confirm ID)"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b59a5f96-3587-44ad-af14-65fd1bd04491",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.938139Z",
+      "modified": "2026-11-23T08:14:11.938139Z",
+      "relationship_type": "related-to",
+      "description": "targets asset",
+      "source_ref": "attack-pattern--9a275aeb-9b20-4282-832a-d1ea922d3c4a",
+      "target_ref": "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+      "labels": [
+        "mbp:w8-testdata",
+        "ai:rel:targets-model",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--4f2145ef-c8e7-46a7-adf6-a1baf52fdfce",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.938349Z",
+      "modified": "2026-11-23T08:14:11.938349Z",
+      "name": "Model abuse or misuse in xApp control loops",
+      "labels": [
+        "ai:threat:model-abuse",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "MITRE ATLAS",
+          "description": "Erode ML Model Integrity (confirm ID)"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--77f2c227-14a5-409e-a6fa-6cd8958ef69e",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.938615Z",
+      "modified": "2026-11-23T08:14:11.938615Z",
+      "relationship_type": "related-to",
+      "description": "targets asset",
+      "source_ref": "attack-pattern--4f2145ef-c8e7-46a7-adf6-a1baf52fdfce",
+      "target_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "labels": [
+        "mbp:w8-testdata",
+        "oran:rel:targets-component",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--779ac88b-207d-41ce-b4ef-26140145619d",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.938801Z",
+      "modified": "2026-11-23T08:14:11.938801Z",
+      "name": "Model integrity or supply-chain tampering",
+      "labels": [
+        "ai:threat:integrity",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "MITRE ATLAS",
+          "description": "Erode ML Model Integrity (confirm ID)"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--465fd388-b005-47af-8d7e-2f34612a4677",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.93901Z",
+      "modified": "2026-11-23T08:14:11.93901Z",
+      "relationship_type": "related-to",
+      "description": "targets asset",
+      "source_ref": "attack-pattern--779ac88b-207d-41ce-b4ef-26140145619d",
+      "target_ref": "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+      "labels": [
+        "mbp:w8-testdata",
+        "ai:rel:targets-model",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--3c766651-2144-47ec-a485-175a15983c1c",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.939197Z",
+      "modified": "2026-11-23T08:14:11.939197Z",
+      "name": "Denial of ML service",
+      "labels": [
+        "ai:threat:dos",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "MITRE ATLAS",
+          "description": "Denial of ML Service (confirm ID)"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--89c8d585-1ee0-49b3-99f8-f9fe73e00290",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.939404Z",
+      "modified": "2026-11-23T08:14:11.939404Z",
+      "relationship_type": "related-to",
+      "description": "targets asset",
+      "source_ref": "attack-pattern--3c766651-2144-47ec-a485-175a15983c1c",
+      "target_ref": "infrastructure--1ca8a734-b4ab-4c1a-8e96-5ecd16a7000f",
+      "labels": [
+        "mbp:w8-testdata",
+        "ai:rel:targets-model",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--753f06f6-f0a0-421c-bb72-874c64fb4037",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.939602Z",
+      "modified": "2026-11-23T08:14:11.939602Z",
+      "name": "Abnormal PQC or hybrid handshake events",
+      "labels": [
+        "pqc:threat:abnormal-events",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "SHIELD-6G quantum CTI work plan",
+          "description": "PQC endpoint/API abuse"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--548c1f3c-85e4-45a9-b712-2426189723a9",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.939821Z",
+      "modified": "2026-11-23T08:14:11.939821Z",
+      "relationship_type": "related-to",
+      "description": "targets asset",
+      "source_ref": "attack-pattern--753f06f6-f0a0-421c-bb72-874c64fb4037",
+      "target_ref": "infrastructure--88413a55-eb35-40a4-85f6-09eff3b3733b",
+      "labels": [
+        "mbp:w8-testdata",
+        "oran:rel:targets-interface",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--020fe844-cd89-4c80-9372-24498229434b",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.939992Z",
+      "modified": "2026-11-23T08:14:11.939992Z",
+      "name": "PQC key lifecycle or configuration weakness",
+      "labels": [
+        "pqc:threat:key-lifecycle",
+        "finding:posture",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "SHIELD-6G quantum CTI work plan",
+          "description": "PQC key lifecycle/configuration"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--4cb6b338-a1a9-4154-9bd3-d598666d9c81",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.940209Z",
+      "modified": "2026-11-23T08:14:11.940209Z",
+      "relationship_type": "related-to",
+      "description": "targets asset",
+      "source_ref": "attack-pattern--020fe844-cd89-4c80-9372-24498229434b",
+      "target_ref": "infrastructure--7e862bad-059f-4a4a-86e8-fce75ad4d48c",
+      "labels": [
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e98fed02-9737-4356-953c-c3201c11330c",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.940371Z",
+      "modified": "2026-11-23T08:14:11.940371Z",
+      "name": "PQC implementation flaw exposure",
+      "labels": [
+        "pqc:threat:implementation-flaw",
+        "finding:posture",
+        "mbp:w8-testdata",
+        "sim:synthetic"
+      ],
+      "external_references": [
+        {
+          "source_name": "Week 2 PQC scenario 8",
+          "description": "PQC library vulnerability correlation"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--16462969-388c-4afc-b822-c6ace0e78421",
+      "created_by_ref": "identity--a5d57577-42a2-4c73-9c21-8b1dabe128d0",
+      "created": "2026-11-23T08:14:11.940652Z",
+      "modified": "2026-11-23T08:14:11.940652Z",
+      "relationship_type": "related-to",
+      "description": "targets asset",
+      "source_ref": "attack-pattern--e98fed02-9737-4356-953c-c3201c11330c",
+      "target_ref": "infrastructure--04e45de8-07e9-40f7-a8ac-1388ee1ec052",
+      "labels": [
+        "mbp:w8-testdata",
+        "oran:rel:targets-component",
+        "sim:synthetic"
+      ]
+    }
+  ]
+}

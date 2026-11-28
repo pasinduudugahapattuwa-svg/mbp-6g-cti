@@ -1,0 +1,10 @@
+.env
+*.env
+opencti.env
+data/
+*.csv.gz
+*.parquet
+*.pcap
+*.pcapng
+__pycache__/
+*.pyc

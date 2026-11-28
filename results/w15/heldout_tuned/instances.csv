@@ -1,0 +1,10 @@
+run,scenario,technique,family,detected,technique_correct,incidents,time_to_detect_s
+w15-run03,quantum_thermal_relaxation,thermal_relaxation,quantum,True,True,1,38.29863500595093
+w15-run03,ml_dos,ml_dos,ai,True,True,1,25.170814037322998
+w15-run03,quantum_depolarizing_noise,depolarizing_noise,quantum,True,True,1,32.714845180511475
+w15-run03,rogue_xapp,rogue_xapp_e2,classical,True,True,1,16.400092840194702
+w15-run03,quantum_gate_insertion,gate_insertion,quantum,True,True,1,28.326173782348633
+w15-run03,pqc_downgrade,pqc_abnormal,pqc,True,True,1,41.77690815925598
+w15-run03,bulk_capture,bulk_capture,pqc,True,True,1,39.60231280326843
+w15-run03,model_extraction,model_extraction,ai,True,True,1,37.2952926158905
+w15-run03,evasion,evasion,ai,True,True,1,32.67140769958496

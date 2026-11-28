@@ -1,0 +1,69 @@
+{
+ "chosen": {
+  "thr": 0.5,
+  "min_windows": 1,
+  "merge_gap_min": 5,
+  "quantum_min_windows": 2,
+  "quantum_merge": true,
+  "cooc": "damped",
+  "corr_window_min": 2.0
+ },
+ "tuning_runs": [
+  "w15-run01",
+  "w15-run02"
+ ],
+ "metrics_on_tuning_runs": {
+  "incidents": 18,
+  "false_incidents": 0,
+  "merged_attacks": 0,
+  "stray": 0,
+  "errors": 0,
+  "errors_non_quantum": 0,
+  "false_during_benign": 0,
+  "false_by_family": "{}",
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "technique_correct": 18,
+  "attack_instances": 18,
+  "quantum_incidents": 6,
+  "quantum_technique_correct": 6,
+  "median_ttd_s": 32.7549090385437,
+  "cooc_links": 0,
+  "checks": "13/13"
+ },
+ "default_on_tuning_runs": {
+  "thr": 0.5,
+  "min_windows": 1,
+  "merge_gap_min": 5,
+  "quantum_min_windows": 1,
+  "quantum_merge": false,
+  "cooc": "w11",
+  "corr_window_min": 60.0,
+  "incidents": 24,
+  "false_incidents": 3,
+  "merged_attacks": 1,
+  "stray": 1,
+  "errors": 5,
+  "errors_non_quantum": 0,
+  "false_during_benign": 0,
+  "false_by_family": "{\"quantum\": 3}",
+  "precision": 0.875,
+  "recall": 1.0,
+  "f1": 0.933,
+  "technique_correct": 18,
+  "attack_instances": 18,
+  "quantum_incidents": 12,
+  "quantum_technique_correct": 6,
+  "median_ttd_s": 22.055729627609253,
+  "cooc_links": 41,
+  "checks": "13/13",
+  "changes_from_default": 0
+ },
+ "rules": {
+  "A": "fewest non-quantum errors (false incidents + incidents covering several attacks or absorbing stray alarms) with recall >= 0.9, then fewest errors overall, then fastest detection, then fewest changes from the W14 default",
+  "B": "fewest errors (false incidents + incidents covering several attacks or absorbing stray alarms) with recall >= 0.9, then most correct techniques, then fewest incidents",
+  "C": "damped rule with the shortest window (2 min): links only near-simultaneous incidents of different families"
+ },
+ "minutes": 1.9
+}

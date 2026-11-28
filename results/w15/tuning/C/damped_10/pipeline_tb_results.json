@@ -1,0 +1,40 @@
+{
+ "runs": [
+  "w15-run01",
+  "w15-run02"
+ ],
+ "pipeline": "mbp-ai-cti-pipeline-1.0",
+ "merge_gap_min": 5.0,
+ "corr_window_min": 10.0,
+ "cooc": "damped",
+ "quantum_merge": true,
+ "quantum_gap_min": 2.0,
+ "stats": {
+  "incidents_created": 18,
+  "events": 124,
+  "incidents_updated": 106,
+  "sightings_created": 2,
+  "sightings_updated": 10,
+  "indicators_updated": 1
+ },
+ "incidents": 18,
+ "co_occurrence_links_unique": 0,
+ "incidents_by_technique": {
+  "bulk_capture": 2,
+  "depolarizing_noise": 2,
+  "evasion": 2,
+  "gate_insertion": 2,
+  "ml_dos": 2,
+  "model_extraction": 2,
+  "pqc_abnormal": 2,
+  "rogue_xapp_e2": 2,
+  "thermal_relaxation": 2
+ },
+ "pipeline_latency_ms": {
+  "median": 0.4471770000122888,
+  "p95": 0.7772041499322313,
+  "max": 1.2078700000301978
+ },
+ "offline_checks": "13/13",
+ "failed_checks": []
+}

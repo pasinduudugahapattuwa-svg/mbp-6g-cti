@@ -1,0 +1,102 @@
+{
+  "summary": {
+    "bundle": "cti_dataset_v1_1_bundle.json",
+    "objects": 168,
+    "by_type": {
+      "identity": 1,
+      "extension-definition": 3,
+      "infrastructure": 19,
+      "software": 1,
+      "vulnerability": 1,
+      "attack-pattern": 17,
+      "course-of-action": 4,
+      "indicator": 10,
+      "ipv4-addr": 4,
+      "network-traffic": 3,
+      "observed-data": 7,
+      "incident": 5,
+      "sighting": 3,
+      "note": 7,
+      "relationship": 78,
+      "file": 1,
+      "domain-name": 1,
+      "report": 1,
+      "x509-certificate": 2
+    },
+    "checks_passed": 10,
+    "checks_total": 10,
+    "stix2_version": "3.0.2"
+  },
+  "checks": {
+    "1_parse_round_trip": {
+      "checked": 168,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "2_pattern_syntax": {
+      "checked": 10,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "3_relationship_validity": {
+      "checked": 78,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "4_referential_integrity": {
+      "checked": 168,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "5_label_policy": {
+      "checked": 168,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "6_extension_completeness": {
+      "checked": 19,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "7_ai_digest_semantics": {
+      "checked": 1,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "8_week2_relationship_chain": {
+      "checked": 6,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "9_incident_context": {
+      "checked": 5,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "10_quantum_evidence_no_leakage": {
+      "checked": 0,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    }
+  }
+}

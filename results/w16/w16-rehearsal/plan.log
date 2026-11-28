@@ -1,0 +1,46 @@
+plan w15: seed 1596, order ['ml_dos', 'benign_xapp_restart', 'quantum_depolarizing_noise', 'pqc_downgrade', 'rogue_xapp', 'benign_legacy_tls_client', 'quantum_thermal_relaxation', 'evasion', 'bulk_capture', 'quantum_gate_insertion', 'benign_flash_crowd', 'model_extraction']
+about 32 min; ground truth -> /home/netslab/mbp_tb/data/w16-rehearsal/ground_truth.jsonl
+  [bg] sudo ip netns exec ue1 sudo -u netslab /home/netslab/mbp_tb/venv/bin/python /home/netslab/mbp_tb/code/tb/clients/qml_replay.py --url http://10.53.1.1:8088 --pool /home/netslab/mbp_tb/models/quantum_pool_balanced.csv.gz --mode-file /home/netslab/mbp_tb/state/quantum_mode --truth /home/netslab/mbp_tb/data/w16-rehearsal/qjobs_truth.jsonl --rate 1.0 --seed 1596
+[2026-11-27T17:46:36.339Z] baseline 120 s (normal traffic only)
+[2026-11-27T17:48:38.426Z] (1/12) START ml_dos  technique=ml_dos
+  [bg] sudo ip netns exec ue1 sudo -u netslab /home/netslab/mbp_tb/venv/bin/python /home/netslab/mbp_tb/code/tb/clients/ml_client.py --url http://10.53.1.1:8088 --mode dos --duration 90.0 --kpm /home/netslab/mbp_tb/data/w16-rehearsal/kpm.jsonl 
+[2026-11-27T17:50:08.427Z] STOP ml_dos; gap 60 s
+[2026-11-27T17:51:10.616Z] (2/12) START benign_xapp_restart  technique=None
+  [bg] cd /home/netslab/mbp_tb/src/oran-sc-ric && docker compose exec -T python_xapp_runner ./kpm_mon_xapp.py --kpm_report_style=5 --http_server_port 8099 --rmr_port 4599
+  $ sudo kill 348588
+[2026-11-27T17:52:40.694Z] STOP benign_xapp_restart; gap 60 s
+[2026-11-27T17:53:42.782Z] (3/12) START quantum_depolarizing_noise  technique=depolarizing_noise
+  quantum mode -> depolarizing_noise
+[2026-11-27T17:55:12.782Z] STOP quantum_depolarizing_noise; gap 60 s
+[2026-11-27T17:56:14.971Z] (4/12) START pqc_downgrade  technique=pqc_abnormal
+  $ sudo iptables -t nat -A PREROUTING -p tcp -d 10.53.1.1 --dport 4433 -m comment --comment mbp-downgrade -j REDIRECT --to-ports 4434
+  [bg] sudo ip netns exec ue1 sudo -u netslab /home/netslab/mbp_tb/venv/bin/python /home/netslab/mbp_tb/code/tb/clients/pqc_client.py --openssl /opt/openssl35/bin/openssl --host 10.53.1.1 --port 4433 --every 5 --duration 90.0 --out /home/netslab/mbp_tb/data/w16-rehearsal/pqc_client.jsonl
+  $ sudo iptables -t nat -D PREROUTING -p tcp -d 10.53.1.1 --dport 4433 -m comment --comment mbp-downgrade -j REDIRECT --to-ports 4434
+[2026-11-27T17:57:45.017Z] STOP pqc_downgrade; gap 60 s
+[2026-11-27T17:58:47.058Z] (5/12) START rogue_xapp  technique=rogue_xapp_e2
+  [bg] cd /home/netslab/mbp_tb/src/oran-sc-ric && docker compose exec -T python_xapp_runner ./mbp_rogue_rc_xapp.py
+  $ sudo kill 374417
+[2026-11-27T18:00:17.131Z] STOP rogue_xapp; gap 60 s
+[2026-11-27T18:01:19.163Z] (6/12) START benign_legacy_tls_client  technique=None
+  [bg] sudo ip netns exec ue1 sudo -u netslab /home/netslab/mbp_tb/venv/bin/python /home/netslab/mbp_tb/code/tb/clients/pqc_client.py --openssl /opt/openssl35/bin/openssl --host 10.53.1.1 --port 4434 --groups X25519 --every 5 --duration 90.0 --out /home/netslab/mbp_tb/data/w16-rehearsal/pqc_client.jsonl
+[2026-11-27T18:02:49.164Z] STOP benign_legacy_tls_client; gap 60 s
+[2026-11-27T18:03:51.196Z] (7/12) START quantum_thermal_relaxation  technique=thermal_relaxation
+  quantum mode -> thermal_relaxation
+[2026-11-27T18:05:21.196Z] STOP quantum_thermal_relaxation; gap 60 s
+[2026-11-27T18:06:23.386Z] (8/12) START evasion  technique=evasion
+  [bg] sudo ip netns exec ue1 sudo -u netslab /home/netslab/mbp_tb/venv/bin/python /home/netslab/mbp_tb/code/tb/clients/ml_client.py --url http://10.53.1.1:8088 --mode evasion --duration 90.0 --kpm /home/netslab/mbp_tb/data/w16-rehearsal/kpm.jsonl 
+  [bg] sudo ip netns exec ue1 sudo -u netslab bash -c 'end=$(( $(date +%s) + 90 )); while [ $(date +%s) -lt $end ]; do echo "=== iperf3 start $(date +%T)"; iperf3 -c 10.53.1.1 -p 5203 -b 30M -t $(( end - $(date +%s) )); sleep 1; done' >> /home/netslab/mbp_tb/data/w16-rehearsal/iperf_evasion.log 2>&1
+[2026-11-27T18:07:53.389Z] STOP evasion; gap 60 s
+[2026-11-27T18:08:55.627Z] (9/12) START bulk_capture  technique=bulk_capture
+  [bg] sudo ip netns exec ue1 sudo -u netslab bash -c 'end=$(( $(date +%s) + 90 )); while [ $(date +%s) -lt $end ]; do echo "=== iperf3 start $(date +%T)"; iperf3 -c 198.51.100.23 -p 5202 -b 20M -t $(( end - $(date +%s) )); sleep 1; done' >> /home/netslab/mbp_tb/data/w16-rehearsal/iperf_bulk.log 2>&1
+[2026-11-27T18:10:25.628Z] STOP bulk_capture; gap 60 s
+[2026-11-27T18:11:27.677Z] (10/12) START quantum_gate_insertion  technique=gate_insertion
+  quantum mode -> gate_insertion
+[2026-11-27T18:12:57.678Z] STOP quantum_gate_insertion; gap 60 s
+[2026-11-27T18:13:59.716Z] (11/12) START benign_flash_crowd  technique=None
+  [bg] sudo ip netns exec ue1 sudo -u netslab bash -c 'end=$(( $(date +%s) + 90 )); while [ $(date +%s) -lt $end ]; do echo "=== iperf3 start $(date +%T)"; iperf3 -c 10.53.1.1 -p 5203 -b 30M -t $(( end - $(date +%s) )); sleep 1; done' >> /home/netslab/mbp_tb/data/w16-rehearsal/iperf_flash_crowd.log 2>&1
+[2026-11-27T18:15:29.717Z] STOP benign_flash_crowd; gap 60 s
+[2026-11-27T18:16:31.763Z] (12/12) START model_extraction  technique=model_extraction
+  [bg] sudo ip netns exec ue1 sudo -u netslab /home/netslab/mbp_tb/venv/bin/python /home/netslab/mbp_tb/code/tb/clients/ml_client.py --url http://10.53.1.1:8088 --mode extraction --duration 90.0 --kpm /home/netslab/mbp_tb/data/w16-rehearsal/kpm.jsonl 
+[2026-11-27T18:18:01.765Z] STOP model_extraction; gap 60 s
+plan finished

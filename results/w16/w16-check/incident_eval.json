@@ -1,0 +1,72 @@
+{
+ "attack_instances": 3,
+ "detected": 3,
+ "technique_correct": 3,
+ "incidents": 3,
+ "true_incidents": 3,
+ "false_incidents": 0,
+ "incidents_covering_several_attacks": 0,
+ "incidents_with_stray_alarms": 0,
+ "false_incidents_during_benign_controls": 0,
+ "benign_control_instances": 0,
+ "false_incidents_by_family": {},
+ "by_family": {
+  "ai": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "false_incidents": 0,
+   "merged_attacks": 0,
+   "stray_alarms": 0
+  },
+  "classical": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "false_incidents": 0,
+   "merged_attacks": 0,
+   "stray_alarms": 0
+  },
+  "quantum": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "false_incidents": 0,
+   "merged_attacks": 0,
+   "stray_alarms": 0
+  }
+ },
+ "incident_precision": 1.0,
+ "instance_recall": 1.0,
+ "f1": 1.0,
+ "time_to_detect_s": {
+  "median": 30.76632070541382,
+  "p95": 37.34611523151398
+ },
+ "per_scenario": {
+  "model_extraction": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 30.8
+  },
+  "quantum_gate_insertion": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 38.1
+  },
+  "rogue_xapp": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 5.0
+  }
+ }
+}

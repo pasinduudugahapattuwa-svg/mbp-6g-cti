@@ -1,0 +1,211 @@
+{
+ "detector": "mbp-tb-detector-1.1",
+ "window_s": 30,
+ "threshold": 0.5,
+ "runs": [
+  "w13-run01",
+  "w13-run02",
+  "w13-run03",
+  "w13-run04",
+  "w13-run06",
+  "w13-run07",
+  "w13-run08"
+ ],
+ "model_loro": {
+  "windows": 742,
+  "attack_windows": 210,
+  "per_class": {
+   "evasion": {
+    "precision": 0.976,
+    "recall": 0.976,
+    "f1": 0.976,
+    "support": 42
+   },
+   "ml_dos": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 42
+   },
+   "model_extraction": {
+    "precision": 0.953,
+    "recall": 0.976,
+    "f1": 0.965,
+    "support": 42
+   },
+   "normal": {
+    "precision": 0.996,
+    "recall": 0.968,
+    "f1": 0.982,
+    "support": 532
+   },
+   "rogue_xapp_e2": {
+    "precision": 0.857,
+    "recall": 1.0,
+    "f1": 0.923,
+    "support": 84
+   }
+  },
+  "attack_vs_normal": {
+   "precision": 0.924,
+   "recall": 0.99,
+   "f1": 0.956
+  },
+  "false_alarm_rate_normal_windows": 0.032,
+  "false_alarm_rate_benign_control_windows": 0.0,
+  "confusion": {
+   "evasion": {
+    "evasion": 41,
+    "ml_dos": 0,
+    "model_extraction": 0,
+    "normal": 1,
+    "rogue_xapp_e2": 0
+   },
+   "ml_dos": {
+    "evasion": 0,
+    "ml_dos": 42,
+    "model_extraction": 0,
+    "normal": 0,
+    "rogue_xapp_e2": 0
+   },
+   "model_extraction": {
+    "evasion": 0,
+    "ml_dos": 0,
+    "model_extraction": 41,
+    "normal": 2,
+    "rogue_xapp_e2": 0
+   },
+   "normal": {
+    "evasion": 1,
+    "ml_dos": 0,
+    "model_extraction": 1,
+    "normal": 515,
+    "rogue_xapp_e2": 0
+   },
+   "rogue_xapp_e2": {
+    "evasion": 0,
+    "ml_dos": 0,
+    "model_extraction": 0,
+    "normal": 14,
+    "rogue_xapp_e2": 84
+   }
+  }
+ },
+ "per_run": {
+  "w13-run01": {
+   "precision": 0.938,
+   "recall": 1.0,
+   "f1": 0.968
+  },
+  "w13-run02": {
+   "precision": 0.938,
+   "recall": 1.0,
+   "f1": 0.968
+  },
+  "w13-run03": {
+   "precision": 0.938,
+   "recall": 1.0,
+   "f1": 0.968
+  },
+  "w13-run04": {
+   "precision": 0.938,
+   "recall": 1.0,
+   "f1": 0.968
+  },
+  "w13-run06": {
+   "precision": 0.906,
+   "recall": 0.967,
+   "f1": 0.935
+  },
+  "w13-run07": {
+   "precision": 0.906,
+   "recall": 0.967,
+   "f1": 0.935
+  },
+  "w13-run08": {
+   "precision": 0.909,
+   "recall": 1.0,
+   "f1": 0.952
+  }
+ },
+ "rules": {
+  "windows": 742,
+  "attack_windows": 210,
+  "per_class": {
+   "evasion": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 42
+   },
+   "ml_dos": {
+    "precision": 0.913,
+    "recall": 1.0,
+    "f1": 0.955,
+    "support": 42
+   },
+   "model_extraction": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 42
+   },
+   "normal": {
+    "precision": 0.86,
+    "recall": 0.966,
+    "f1": 0.91,
+    "support": 532
+   },
+   "rogue_xapp_e2": {
+    "precision": 0.857,
+    "recall": 1.0,
+    "f1": 0.923,
+    "support": 84
+   }
+  },
+  "attack_vs_normal": {
+   "precision": 0.875,
+   "recall": 0.6,
+   "f1": 0.712
+  },
+  "false_alarm_rate_normal_windows": 0.0338,
+  "false_alarm_rate_benign_control_windows": 0.0,
+  "confusion": {
+   "evasion": {
+    "evasion": 0,
+    "ml_dos": 0,
+    "model_extraction": 0,
+    "normal": 0,
+    "rogue_xapp_e2": 0
+   },
+   "ml_dos": {
+    "evasion": 0,
+    "ml_dos": 42,
+    "model_extraction": 0,
+    "normal": 4,
+    "rogue_xapp_e2": 0
+   },
+   "model_extraction": {
+    "evasion": 0,
+    "ml_dos": 0,
+    "model_extraction": 0,
+    "normal": 0,
+    "rogue_xapp_e2": 0
+   },
+   "normal": {
+    "evasion": 42,
+    "ml_dos": 0,
+    "model_extraction": 42,
+    "normal": 514,
+    "rogue_xapp_e2": 0
+   },
+   "rogue_xapp_e2": {
+    "evasion": 0,
+    "ml_dos": 0,
+    "model_extraction": 0,
+    "normal": 14,
+    "rogue_xapp_e2": 84
+   }
+  }
+ }
+}

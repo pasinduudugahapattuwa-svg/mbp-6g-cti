@@ -1,0 +1,27 @@
+{
+ "runs": [
+  "w12-run01"
+ ],
+ "pipeline": "mbp-ai-cti-pipeline-1.0",
+ "merge_gap_min": 30,
+ "corr_window_min": 60,
+ "stats": {
+  "incidents_created": 3,
+  "events": 19,
+  "incidents_updated": 16,
+  "indicators_updated": 0
+ },
+ "incidents": 3,
+ "incidents_by_technique": {
+  "gate_insertion": 1,
+  "pqc_abnormal": 1,
+  "rogue_xapp_e2": 1
+ },
+ "pipeline_latency_ms": {
+  "median": 0.5462249991978751,
+  "p95": 0.9494389005340039,
+  "max": 1.5783489998284495
+ },
+ "offline_checks": "13/13",
+ "failed_checks": []
+}

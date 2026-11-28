@@ -1,0 +1,167 @@
+{
+  "settings": {
+    "sample_rows": 200000,
+    "seed": 42,
+    "pipeline": "mbp-ai-cti-pipeline-1.0",
+    "merge_gap_min": 30,
+    "correlation_window_min": 60
+  },
+  "pipeline": {
+    "incidents_created": 108,
+    "events": 244,
+    "incidents_updated": 136,
+    "sightings_created": 48,
+    "co_occurrence_links": 29,
+    "indicators_updated": 6
+  },
+  "latency_ms": {
+    "median": 6.035100001099636,
+    "p95": 19.469234999542092,
+    "max": 51.15219999970577,
+    "events": 244
+  },
+  "eval_oran": {
+    "events": 64,
+    "episodes_in_test_runs": 56,
+    "episodes_with_incident": 56,
+    "incidents": 57,
+    "false_incidents": 1,
+    "incidents_per_detected_episode_mean": 1.0,
+    "episodes_split_over_2plus_incidents": 0
+  },
+  "eval_quantum": {
+    "attack_segments": 42,
+    "segments_detected": 42,
+    "segments_with_correct_technique": 42,
+    "incidents": 51,
+    "false_incidents": 2,
+    "clean_windows": 360,
+    "clean_windows_flagged": 2,
+    "per_class": {
+      "amplitude_damping": {
+        "segments": 6,
+        "detected": 6,
+        "technique_correct": 6,
+        "incidents": 6
+      },
+      "depolarizing_noise": {
+        "segments": 6,
+        "detected": 6,
+        "technique_correct": 6,
+        "incidents": 8
+      },
+      "gate_insertion": {
+        "segments": 6,
+        "detected": 6,
+        "technique_correct": 6,
+        "incidents": 6
+      },
+      "measurement_tampering": {
+        "segments": 6,
+        "detected": 6,
+        "technique_correct": 6,
+        "incidents": 6
+      },
+      "pulse_level_attack": {
+        "segments": 6,
+        "detected": 6,
+        "technique_correct": 6,
+        "incidents": 11
+      },
+      "swap_injection": {
+        "segments": 6,
+        "detected": 6,
+        "technique_correct": 6,
+        "incidents": 6
+      },
+      "thermal_relaxation": {
+        "segments": 6,
+        "detected": 6,
+        "technique_correct": 6,
+        "incidents": 6
+      }
+    }
+  },
+  "correlation": {
+    "incidents": 108,
+    "matching known indicators": 8,
+    "sightings created / updated": "48 / 0",
+    "prior indicators updated": 6,
+    "on an asset with a posture weakness": 9,
+    "repeat of an earlier incident": 48,
+    "linked to a co-occurring incident": 46
+  },
+  "severity": {
+    "ai": {
+      "2": 1,
+      "3": 17,
+      "4": 13,
+      "5": 1
+    },
+    "classical": {
+      "2": 0,
+      "3": 0,
+      "4": 6,
+      "5": 2
+    },
+    "pqc": {
+      "2": 4,
+      "3": 6,
+      "4": 6,
+      "5": 1
+    },
+    "quantum": {
+      "2": 10,
+      "3": 14,
+      "4": 18,
+      "5": 9
+    }
+  },
+  "replay": {
+    "actions": {
+      "ignored": 244
+    },
+    "incidents_before": 108,
+    "incidents_after": 108,
+    "objects_before": 1446,
+    "objects_after": 1446
+  },
+  "promotion": {
+    "candidates_main_run": 0,
+    "test_indicators_created": 1,
+    "test_bundle_checks": "13/13"
+  },
+  "bundle": {
+    "objects": 1446,
+    "by_type": {
+      "identity": 2,
+      "extension-definition": 5,
+      "infrastructure": 20,
+      "software": 1,
+      "vulnerability": 1,
+      "attack-pattern": 24,
+      "course-of-action": 6,
+      "indicator": 10,
+      "ipv4-addr": 25,
+      "network-traffic": 3,
+      "observed-data": 251,
+      "incident": 113,
+      "sighting": 51,
+      "note": 7,
+      "relationship": 677,
+      "file": 1,
+      "domain-name": 2,
+      "report": 1,
+      "x509-certificate": 2,
+      "x-detection-window": 244
+    },
+    "checks_passed": 13,
+    "checks_total": 13
+  },
+  "opencti": {
+    "dry_run": true,
+    "objects": 1446,
+    "would_call": "OpenCTIApiClient(url, token).stix2.import_bundle_from_json(json, update=True)"
+  },
+  "runtime_minutes": 2.67
+}

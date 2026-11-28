@@ -1,0 +1,42 @@
+{
+ "setting": {
+  "thr": 0.5,
+  "min_windows": 1,
+  "merge_gap_min": 5.0,
+  "quantum_min_windows": 1,
+  "quantum_merge": false,
+  "cooc": "w11",
+  "corr_window_min": 60.0
+ },
+ "source": "default",
+ "runs": [
+  "w15-run03"
+ ],
+ "result": {
+  "thr": 0.5,
+  "min_windows": 1,
+  "merge_gap_min": 5.0,
+  "quantum_min_windows": 1,
+  "quantum_merge": false,
+  "cooc": "w11",
+  "corr_window_min": 60.0,
+  "incidents": 9,
+  "false_incidents": 0,
+  "merged_attacks": 0,
+  "stray": 0,
+  "errors": 0,
+  "errors_non_quantum": 0,
+  "false_during_benign": 0,
+  "false_by_family": "{}",
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "technique_correct": 9,
+  "attack_instances": 9,
+  "quantum_incidents": 3,
+  "quantum_technique_correct": 3,
+  "median_ttd_s": 25.170814037322998,
+  "cooc_links": 6,
+  "checks": "13/13"
+ }
+}

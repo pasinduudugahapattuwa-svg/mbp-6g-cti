@@ -1,0 +1,554 @@
+{
+  "settings": {
+    "sample_rows": 200000,
+    "use_timing": false,
+    "seed": 42,
+    "detector": "mbp-quantum-detector-1.0"
+  },
+  "audit": {
+    "balanced": {
+      "rows": 200000,
+      "class_counts": {
+        "clean": 60000,
+        "swap_injection": 20000,
+        "thermal_relaxation": 20000,
+        "measurement_tampering": 20000,
+        "pulse_level_attack": 20000,
+        "gate_insertion": 20000,
+        "depolarizing_noise": 20000,
+        "amplitude_damping": 20000
+      },
+      "circuit_types": {
+        "QSVM": 66967,
+        "QNN": 66906,
+        "VQC": 66127
+      },
+      "missing_values": 0,
+      "attack_params_zero_for_all_clean_rows": true,
+      "attack_param_columns_all_zero": [
+        "dp_purity_proxy",
+        "dp_uniformity_score",
+        "ad_damping_param",
+        "ad_coherence_factor",
+        "ad_pop_asymmetry",
+        "ad_pop_ratio",
+        "mt_flip_prob",
+        "mt_uniformity",
+        "mt_parity_deviation",
+        "pl_detuning_mag",
+        "pl_phase_coherence",
+        "pl_oscillation_metric",
+        "tr_t1",
+        "tr_t2",
+        "tr_gate_time",
+        "tr_decay_ratio",
+        "tr_coherence_est"
+      ],
+      "has_noise_model_by_class": {
+        "amplitude_damping": 1.0,
+        "clean": 0.0,
+        "depolarizing_noise": 1.0,
+        "gate_insertion": 0.0,
+        "measurement_tampering": 1.0,
+        "pulse_level_attack": 1.0,
+        "swap_injection": 0.0,
+        "thermal_relaxation": 1.0
+      },
+      "exec_time_over_60s": 5,
+      "exec_time_negative": 1,
+      "file_sorted_by_class": false,
+      "exec_time_median_by_class": {
+        "amplitude_damping": 0.25,
+        "clean": 0.253,
+        "depolarizing_noise": 0.26,
+        "gate_insertion": 0.255,
+        "measurement_tampering": 0.246,
+        "pulse_level_attack": 0.25,
+        "swap_injection": 0.257,
+        "thermal_relaxation": 0.254
+      }
+    },
+    "unbalanced": {
+      "rows": 200000,
+      "class_counts": {
+        "clean": 60000,
+        "swap_injection": 40000,
+        "gate_insertion": 30000,
+        "depolarizing_noise": 20000,
+        "amplitude_damping": 20000,
+        "measurement_tampering": 15000,
+        "pulse_level_attack": 10000,
+        "thermal_relaxation": 5000
+      },
+      "circuit_types": {
+        "QSVM": 66926,
+        "QNN": 66871,
+        "VQC": 66203
+      },
+      "missing_values": 0,
+      "attack_params_zero_for_all_clean_rows": true,
+      "attack_param_columns_all_zero": [
+        "dp_purity_proxy",
+        "dp_uniformity_score",
+        "ad_damping_param",
+        "ad_coherence_factor",
+        "ad_pop_asymmetry",
+        "ad_pop_ratio",
+        "mt_flip_prob",
+        "mt_uniformity",
+        "mt_parity_deviation",
+        "pl_detuning_mag",
+        "pl_phase_coherence",
+        "pl_oscillation_metric",
+        "tr_t1",
+        "tr_t2",
+        "tr_gate_time",
+        "tr_decay_ratio",
+        "tr_coherence_est"
+      ],
+      "has_noise_model_by_class": {
+        "amplitude_damping": 1.0,
+        "clean": 0.0,
+        "depolarizing_noise": 1.0,
+        "gate_insertion": 0.0,
+        "measurement_tampering": 1.0,
+        "pulse_level_attack": 1.0,
+        "swap_injection": 0.0,
+        "thermal_relaxation": 1.0
+      },
+      "exec_time_over_60s": 0,
+      "exec_time_negative": 0,
+      "file_sorted_by_class": false,
+      "exec_time_median_by_class": {
+        "amplitude_damping": 0.139,
+        "clean": 0.133,
+        "depolarizing_noise": 0.131,
+        "gate_insertion": 0.137,
+        "measurement_tampering": 0.136,
+        "pulse_level_attack": 0.139,
+        "swap_injection": 0.134,
+        "thermal_relaxation": 0.18
+      }
+    }
+  },
+  "leakage_demo": {
+    "columns": [
+      "swap_intensity",
+      "n_swaps",
+      "gate_ins_intensity",
+      "n_insertions",
+      "dp_error_rate",
+      "dp_purity_proxy",
+      "dp_uniformity_score",
+      "ad_damping_param",
+      "ad_coherence_factor",
+      "ad_pop_asymmetry",
+      "ad_pop_ratio",
+      "mt_flip_prob",
+      "mt_uniformity",
+      "mt_parity_deviation",
+      "pl_detuning_mag",
+      "pl_phase_coherence",
+      "pl_oscillation_metric",
+      "tr_t1",
+      "tr_t2",
+      "tr_gate_time",
+      "tr_decay_ratio",
+      "tr_coherence_est",
+      "has_noise_model"
+    ],
+    "accuracy_on_test": 0.8525333333333334
+  },
+  "balanced": {
+    "accuracy": 0.6385,
+    "macro_f1": 0.5678820816367102,
+    "per_class": {
+      "clean": {
+        "precision": 0.5725,
+        "recall": 0.8989,
+        "f1": 0.6995,
+        "support": 9000
+      },
+      "swap_injection": {
+        "precision": 0.9953,
+        "recall": 0.988,
+        "f1": 0.9916,
+        "support": 3000
+      },
+      "gate_insertion": {
+        "precision": 0.9936,
+        "recall": 0.9857,
+        "f1": 0.9896,
+        "support": 3000
+      },
+      "depolarizing_noise": {
+        "precision": 0.4579,
+        "recall": 0.5253,
+        "f1": 0.4893,
+        "support": 3000
+      },
+      "amplitude_damping": {
+        "precision": 0.6496,
+        "recall": 0.254,
+        "f1": 0.3652,
+        "support": 3000
+      },
+      "measurement_tampering": {
+        "precision": 0.5496,
+        "recall": 0.6797,
+        "f1": 0.6077,
+        "support": 3000
+      },
+      "pulse_level_attack": {
+        "precision": 0.4184,
+        "recall": 0.0897,
+        "f1": 0.1477,
+        "support": 3000
+      },
+      "thermal_relaxation": {
+        "precision": 0.5264,
+        "recall": 0.166,
+        "f1": 0.2524,
+        "support": 3000
+      }
+    },
+    "fit_seconds": 33.3
+  },
+  "single_job_alerts": {
+    "threshold": 0.7708616768570191,
+    "default_0.5": {
+      "precision": 0.8438668661181751,
+      "recall": 0.8596190476190476,
+      "f1": 0.8516701264389508,
+      "clean_false_alarm_rate": 0.3711111111111111,
+      "recall_by_class": {
+        "swap_injection": 0.995,
+        "gate_insertion": 0.995,
+        "depolarizing_noise": 0.9856666666666667,
+        "amplitude_damping": 0.672,
+        "measurement_tampering": 0.9996666666666667,
+        "pulse_level_attack": 0.789,
+        "thermal_relaxation": 0.581
+      }
+    },
+    "tuned": {
+      "precision": 0.9704195804195804,
+      "recall": 0.6608095238095238,
+      "f1": 0.7862322946175637,
+      "clean_false_alarm_rate": 0.047,
+      "recall_by_class": {
+        "swap_injection": 0.984,
+        "gate_insertion": 0.983,
+        "depolarizing_noise": 0.809,
+        "amplitude_damping": 0.21366666666666667,
+        "measurement_tampering": 0.9683333333333334,
+        "pulse_level_attack": 0.501,
+        "thermal_relaxation": 0.16666666666666666
+      }
+    }
+  },
+  "batch_detection": {
+    "1": {
+      "threshold": 0.9247,
+      "clean_false_alarm_rate": 0.0075,
+      "swap_injection": 0.968,
+      "gate_insertion": 0.9755,
+      "depolarizing_noise": 0.682,
+      "amplitude_damping": 0.086,
+      "measurement_tampering": 0.8405,
+      "pulse_level_attack": 0.421,
+      "thermal_relaxation": 0.0695
+    },
+    "5": {
+      "threshold": 0.632,
+      "clean_false_alarm_rate": 0.0115,
+      "swap_injection": 1.0,
+      "gate_insertion": 1.0,
+      "depolarizing_noise": 0.9995,
+      "amplitude_damping": 0.346,
+      "measurement_tampering": 1.0,
+      "pulse_level_attack": 0.8405,
+      "thermal_relaxation": 0.1905
+    },
+    "10": {
+      "threshold": 0.5697,
+      "clean_false_alarm_rate": 0.009,
+      "swap_injection": 1.0,
+      "gate_insertion": 1.0,
+      "depolarizing_noise": 1.0,
+      "amplitude_damping": 0.696,
+      "measurement_tampering": 1.0,
+      "pulse_level_attack": 0.986,
+      "thermal_relaxation": 0.431
+    },
+    "20": {
+      "threshold": 0.5304,
+      "clean_false_alarm_rate": 0.0055,
+      "swap_injection": 1.0,
+      "gate_insertion": 1.0,
+      "depolarizing_noise": 1.0,
+      "amplitude_damping": 0.9615,
+      "measurement_tampering": 1.0,
+      "pulse_level_attack": 1.0,
+      "thermal_relaxation": 0.7515
+    }
+  },
+  "unbalanced": {
+    "macro_f1_unweighted": 0.5500099620959433,
+    "macro_f1_weighted": 0.5712155128307224,
+    "per_class_unweighted": {
+      "clean": {
+        "precision": 0.7278,
+        "recall": 0.8961,
+        "f1": 0.8032,
+        "support": 9000
+      },
+      "swap_injection": {
+        "precision": 0.9965,
+        "recall": 0.9962,
+        "f1": 0.9963,
+        "support": 6000
+      },
+      "gate_insertion": {
+        "precision": 0.9953,
+        "recall": 0.9882,
+        "f1": 0.9917,
+        "support": 4500
+      },
+      "depolarizing_noise": {
+        "precision": 0.4817,
+        "recall": 0.565,
+        "f1": 0.52,
+        "support": 3000
+      },
+      "amplitude_damping": {
+        "precision": 0.5214,
+        "recall": 0.3417,
+        "f1": 0.4128,
+        "support": 3000
+      },
+      "measurement_tampering": {
+        "precision": 0.4628,
+        "recall": 0.5333,
+        "f1": 0.4956,
+        "support": 2250
+      },
+      "pulse_level_attack": {
+        "precision": 0.4128,
+        "recall": 0.09,
+        "f1": 0.1478,
+        "support": 1500
+      },
+      "thermal_relaxation": {
+        "precision": 0.2766,
+        "recall": 0.0173,
+        "f1": 0.0326,
+        "support": 750
+      }
+    },
+    "per_class_weighted": {
+      "clean": {
+        "precision": 0.8593,
+        "recall": 0.5396,
+        "f1": 0.6629,
+        "support": 9000
+      },
+      "swap_injection": {
+        "precision": 0.9919,
+        "recall": 0.9952,
+        "f1": 0.9935,
+        "support": 6000
+      },
+      "gate_insertion": {
+        "precision": 0.9911,
+        "recall": 0.988,
+        "f1": 0.9895,
+        "support": 4500
+      },
+      "depolarizing_noise": {
+        "precision": 0.4756,
+        "recall": 0.406,
+        "f1": 0.4381,
+        "support": 3000
+      },
+      "amplitude_damping": {
+        "precision": 0.4214,
+        "recall": 0.5703,
+        "f1": 0.4847,
+        "support": 3000
+      },
+      "measurement_tampering": {
+        "precision": 0.4358,
+        "recall": 0.628,
+        "f1": 0.5146,
+        "support": 2250
+      },
+      "pulse_level_attack": {
+        "precision": 0.3218,
+        "recall": 0.3347,
+        "f1": 0.3281,
+        "support": 1500
+      },
+      "thermal_relaxation": {
+        "precision": 0.1037,
+        "recall": 0.3347,
+        "f1": 0.1584,
+        "support": 750
+      }
+    }
+  },
+  "cross_dataset": {
+    "balanced model on unbalanced test": {
+      "accuracy": 0.7282,
+      "macro_f1": 0.5248225352132796,
+      "binary_f1": 0.8898630136986302
+    },
+    "unbalanced weighted model on balanced test": {
+      "accuracy": 0.5434666666666667,
+      "macro_f1": 0.5303402510315952,
+      "binary_f1": 0.8441501682618767
+    }
+  },
+  "anomaly": {
+    "precision": 0.7652811735941321,
+    "recall": 0.014904761904761905,
+    "f1": 0.029240039235835395,
+    "clean_false_alarm_rate": 0.010666666666666666,
+    "recall_by_class": {
+      "swap_injection": 0.030666666666666665,
+      "gate_insertion": 0.014666666666666666,
+      "depolarizing_noise": 0.012,
+      "amplitude_damping": 0.011333333333333334,
+      "measurement_tampering": 0.006333333333333333,
+      "pulse_level_attack": 0.017,
+      "thermal_relaxation": 0.012333333333333333
+    }
+  },
+  "hybrid": {
+    "precision": 0.9643300676141852,
+    "recall": 0.6655714285714286,
+    "f1": 0.7875697300952273,
+    "clean_false_alarm_rate": 0.057444444444444444,
+    "recall_by_class": {
+      "swap_injection": 0.9846666666666667,
+      "gate_insertion": 0.9843333333333333,
+      "depolarizing_noise": 0.8106666666666666,
+      "amplitude_damping": 0.22266666666666668,
+      "measurement_tampering": 0.9686666666666667,
+      "pulse_level_attack": 0.5096666666666667,
+      "thermal_relaxation": 0.17833333333333334
+    }
+  },
+  "unseen_attack": {
+    "SWAP gate injection": {
+      "supervised": 0.7943,
+      "hybrid": 0.8143
+    },
+    "Malicious gate insertion": {
+      "supervised": 0.54,
+      "hybrid": 0.549
+    },
+    "Depolarizing noise injection": {
+      "supervised": 0.949,
+      "hybrid": 0.95
+    },
+    "Amplitude damping injection": {
+      "supervised": 0.2253,
+      "hybrid": 0.234
+    },
+    "Measurement tampering": {
+      "supervised": 0.993,
+      "hybrid": 0.9933
+    },
+    "Pulse-level attack": {
+      "supervised": 0.6153,
+      "hybrid": 0.6223
+    },
+    "Thermal relaxation injection": {
+      "supervised": 0.263,
+      "hybrid": 0.2717
+    }
+  },
+  "top_features": {
+    "two_qubit_share": 0.1315,
+    "circuit_depth": 0.1296,
+    "normalized_entropy": 0.0722,
+    "outcome_ratio": 0.0703,
+    "n_single_qubit_gates_vs_clean": 0.0587,
+    "prob_max_vs_clean": 0.05,
+    "normalized_entropy_vs_clean": 0.044,
+    "type_QNN": 0.0397,
+    "n_two_qubit_gates": 0.0333,
+    "type_QSVM": 0.0279,
+    "prob_range": 0.0265,
+    "n_single_qubit_gates": 0.0264,
+    "prob_cv_vs_clean": 0.0252,
+    "purity_proxy_vs_clean": 0.0251,
+    "outcome_coverage": 0.0203
+  },
+  "cti": {
+    "dataset_sha256": "a84316192ba8c6dffa3908c8da29cf704bd444be479e36719ff180d8ca414444",
+    "incidents": [
+      {
+        "class": "swap_injection",
+        "id": "Q-7.1",
+        "finding": "attack",
+        "jobs_flagged": 2951,
+        "correct_share": 0.998,
+        "confidence": 99
+      },
+      {
+        "class": "gate_insertion",
+        "id": "Q-7.2",
+        "finding": "attack",
+        "jobs_flagged": 2955,
+        "correct_share": 0.996,
+        "confidence": 99
+      },
+      {
+        "class": "depolarizing_noise",
+        "id": "Q-7.3",
+        "finding": "behaviour",
+        "jobs_flagged": 3040,
+        "correct_share": 0.476,
+        "confidence": 48
+      },
+      {
+        "class": "amplitude_damping",
+        "id": "Q-7.4",
+        "finding": "behaviour",
+        "jobs_flagged": 620,
+        "correct_share": 0.721,
+        "confidence": 73
+      },
+      {
+        "class": "measurement_tampering",
+        "id": "Q-7.5",
+        "finding": "attack",
+        "jobs_flagged": 3647,
+        "correct_share": 0.553,
+        "confidence": 56
+      },
+      {
+        "class": "pulse_level_attack",
+        "id": "Q-7.6",
+        "finding": "attack",
+        "jobs_flagged": 535,
+        "correct_share": 0.424,
+        "confidence": 45
+      },
+      {
+        "class": "thermal_relaxation",
+        "id": "Q-7.7",
+        "finding": "behaviour",
+        "jobs_flagged": 546,
+        "correct_share": 0.601,
+        "confidence": 63
+      }
+    ],
+    "objects": 263,
+    "checks_passed": 10,
+    "checks_total": 10
+  },
+  "runtime_minutes": 13.7
+}

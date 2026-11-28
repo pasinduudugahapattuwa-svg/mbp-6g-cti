@@ -1,0 +1,20 @@
+# recorded 2026-11-28T06:56:49Z on cumucore
+Linux cumucore 7.0.0-44-generic #44~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 20:33:11 UTC 2 x86_64 x86_64 x86_64 GNU/Linux
+Ubuntu 24.04.4 LTS
+
+## built sources
+srsRAN_Project release_25_10-192-g4bf1543936 4bf1543936d062686d64c10724d2f27a9854f065
+srsRAN_4G release_23_11 eea87b1d893ae58e0b08bc381730c502024ae71f
+oran-sc-ric 621ade2 621ade26251f69a4ad079ba98bb708d8e5aeeb98
+opencti 7.261119.0
+oran-sc-ric 621ade2 621ade26251f69a4ad079ba98bb708d8e5aeeb98
+
+## OpenCTI
+7.261119.0
+
+## tools
+Docker version 29.10.0, build fdd4b8e
+Docker Compose version v5.8.0
+OpenSSL 3.5.4 30 Sep 2025 (Library: OpenSSL 3.5.4 30 Sep 2025)
+TShark (Wireshark) 4.2.2 (Git v4.2.2 packaged as 4.2.2-1.1build3).
+Python 3.12.3

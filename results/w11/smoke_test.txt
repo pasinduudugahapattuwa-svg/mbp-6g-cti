@@ -1,0 +1,32 @@
+
+[1;34m==> Ping UE -> core (10 packets)[0m
+10 packets transmitted, 10 received, 0% packet loss, time 1815ms
+rtt min/avg/max/mdev = 10.056/139.558/419.851/119.506 ms, pipe 3
+
+[1;34m==> Ping core -> UE (10 packets)[0m
+10 packets transmitted, 10 received, 0% packet loss, time 1808ms
+rtt min/avg/max/mdev = 12.959/92.468/245.268/81.412 ms, pipe 2
+
+[1;34m==> iperf UDP uplink 10 Mbit/s, 20 s (srsRAN tutorial test)[0m
+[  1] Sent 17837 datagrams
+[  1] Server Report:
+[ ID] Interval       Transfer     Bandwidth        Jitter   Lost/Total Datagrams
+[  1] 0.0000-20.4532 sec  15.5 MBytes  6.34 Mbits/sec   0.819 ms 6802/17836 (38%)
+
+[1;34m==> KPM throughput seen by the RIC during the test (last 5 reports)[0m
+2026-11-24T18:37:21.538Z {'DRB.UEThpDl': 0.0, 'DRB.UEThpUl': 6654.0}
+2026-11-24T18:37:22.555Z {'DRB.UEThpDl': 0.0, 'DRB.UEThpUl': 6785.0}
+2026-11-24T18:37:23.568Z {'DRB.UEThpDl': 0.0, 'DRB.UEThpUl': 6699.0}
+2026-11-24T18:37:24.583Z {'DRB.UEThpDl': 2.0, 'DRB.UEThpUl': 6798.0}
+2026-11-24T18:37:25.598Z {'DRB.UEThpDl': 0.0, 'DRB.UEThpUl': 6737.0}
+
+[1;34m==> KPM monitor (srsRAN example xApp, window kpm) - last indication[0m
+
+RIC Indication Received from gnbd_001_001_00019b_0 for Subscription ID: 1, KPM Report Style: 5
+E2SM_KPM RIC Indication Content:
+-ColletStartTime:  2026-11-24 18:37:25
+-Measurements Data:
+--UE_id: 0
+---granulPeriod: 1000
+---Metric: DRB.UEThpDl, Value: [0.0]
+[1;32m[ok][0m Smoke test done

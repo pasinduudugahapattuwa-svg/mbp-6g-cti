@@ -1,0 +1,305 @@
+{
+  "dataset": {
+    "rows": 86400,
+    "runs": 10,
+    "cells_per_run": 6,
+    "hours_per_run": 24,
+    "features": 39,
+    "label_counts": {
+      "normal": 83741,
+      "rogue_xapp_e2": 406,
+      "model_extraction": 400,
+      "model_abuse": 400,
+      "ml_dos": 393,
+      "evasion": 384,
+      "bulk_capture": 341,
+      "pqc_abnormal": 335
+    },
+    "benign_event_rows": {
+      "cert_rotation": 574,
+      "retraining_burst": 559,
+      "flash_crowd": 525,
+      "diagnostic_mirror": 493
+    },
+    "split": {
+      "train": [
+        "run00",
+        "run01",
+        "run02",
+        "run03",
+        "run04"
+      ],
+      "validation": [
+        "run05"
+      ],
+      "test": [
+        "run06",
+        "run07",
+        "run08",
+        "run09"
+      ]
+    },
+    "ioc_values_from_cti": [
+      "198.51.100.23",
+      "198.51.100.24",
+      "198.51.100.25",
+      "203.0.113.10",
+      "ric-telemetry-sync.example.org",
+      "xapp-updates.example.net"
+    ],
+    "simulation_flag": "synthetic"
+  },
+  "supervised_random_forest": {
+    "precision": 0.9980769230769231,
+    "recall": 0.9914040114613181,
+    "f1": 0.9947292764734068,
+    "false_alerts": 2,
+    "fp_per_cell_hour": 0.0035807000268552507,
+    "benign_event_alert_rate": 0.0023228803716608595,
+    "per_class_recall": {
+      "bulk_capture": 1.0,
+      "evasion": 1.0,
+      "ml_dos": 0.9928057553956835,
+      "model_abuse": 0.9817073170731707,
+      "model_extraction": 1.0,
+      "pqc_abnormal": 0.9545454545454546,
+      "rogue_xapp_e2": 1.0
+    },
+    "class_attribution_accuracy": 1.0,
+    "per_run_f1": {
+      "run06": 0.9904397705544933,
+      "run07": 0.9910233393177738,
+      "run08": 0.9981167608286252,
+      "run09": 1.0
+    },
+    "episodes": {
+      "total": 56,
+      "detected": 56,
+      "detected_2_consecutive": 56,
+      "median_ttd_min": 0.0,
+      "per_class_detected": {
+        "bulk_capture": {
+          "sum": 8,
+          "count": 8
+        },
+        "evasion": {
+          "sum": 8,
+          "count": 8
+        },
+        "ml_dos": {
+          "sum": 8,
+          "count": 8
+        },
+        "model_abuse": {
+          "sum": 8,
+          "count": 8
+        },
+        "model_extraction": {
+          "sum": 8,
+          "count": 8
+        },
+        "pqc_abnormal": {
+          "sum": 8,
+          "count": 8
+        },
+        "rogue_xapp_e2": {
+          "sum": 8,
+          "count": 8
+        }
+      }
+    },
+    "top_features": {
+      "api_top_caller_share": 0.0594,
+      "thp_ratio_log_m5": 0.0592,
+      "mirror_mb": 0.0569,
+      "e2_unknown_xapp_msgs": 0.0541,
+      "thp_ratio_log": 0.0539,
+      "api_queries": 0.0518,
+      "api_input_entropy": 0.047,
+      "mirror_mb_s5": 0.0454,
+      "api_queries_m5": 0.0436,
+      "ctrl_flips_m5": 0.0407,
+      "infer_latency_ms_m5": 0.0402,
+      "pqc_malformed": 0.04
+    }
+  },
+  "unsupervised_isolation_forest": {
+    "precision": 0.6284313725490196,
+    "recall": 0.612225405921681,
+    "f1": 0.6202225447508466,
+    "false_alerts": 379,
+    "fp_per_cell_hour": 0.67854265508907,
+    "benign_event_alert_rate": 0.2926829268292683,
+    "per_class_recall": {
+      "bulk_capture": 0.5223880597014925,
+      "evasion": 0.04242424242424243,
+      "ml_dos": 0.9784172661870504,
+      "model_abuse": 0.975609756097561,
+      "model_extraction": 0.8353658536585366,
+      "pqc_abnormal": 0.990909090909091,
+      "rogue_xapp_e2": 0.1286549707602339
+    },
+    "threshold_target_fpr_on_validation": 0.01
+  },
+  "hybrid_rf_or_iforest": {
+    "0.01": {
+      "precision": 0.7336612789880534,
+      "recall": 0.997134670487106,
+      "f1": 0.8453441295546559,
+      "false_alerts": 379,
+      "fp_per_cell_hour": 0.67854265508907,
+      "benign_event_alert_rate": 0.2926829268292683,
+      "per_class_recall": {
+        "bulk_capture": 1.0,
+        "evasion": 1.0,
+        "ml_dos": 0.9928057553956835,
+        "model_abuse": 0.9939024390243902,
+        "model_extraction": 1.0,
+        "pqc_abnormal": 0.990909090909091,
+        "rogue_xapp_e2": 1.0
+      }
+    },
+    "0.001": {
+      "precision": 0.9719101123595506,
+      "recall": 0.9914040114613181,
+      "f1": 0.9815602836879432,
+      "false_alerts": 30,
+      "fp_per_cell_hour": 0.05371050040282876,
+      "benign_event_alert_rate": 0.026713124274099883,
+      "per_class_recall": {
+        "bulk_capture": 1.0,
+        "evasion": 1.0,
+        "ml_dos": 0.9928057553956835,
+        "model_abuse": 0.9817073170731707,
+        "model_extraction": 1.0,
+        "pqc_abnormal": 0.9545454545454546,
+        "rogue_xapp_e2": 1.0
+      }
+    }
+  },
+  "unseen_attack_recall_supervised": {
+    "rogue_xapp_e2": 0.0,
+    "evasion": 0.0,
+    "model_extraction": 0.0,
+    "model_abuse": 0.0,
+    "ml_dos": 0.0,
+    "pqc_abnormal": 0.0,
+    "bulk_capture": 0.0
+  },
+  "unseen_attack_recall_hybrid_fpr0.001": {
+    "rogue_xapp_e2": 0.005847953216374269,
+    "evasion": 0.0,
+    "model_extraction": 0.23170731707317074,
+    "model_abuse": 0.5304878048780488,
+    "ml_dos": 0.5467625899280576,
+    "pqc_abnormal": 0.8454545454545455,
+    "bulk_capture": 0.029850746268656716
+  },
+  "ai1_poisoning_drift": {
+    "raw_kpm": {
+      "threshold_ks": 0.1411515131971813,
+      "clean_batch_false_alarm_rate": 0.0,
+      "poisoned_batch_detection_rate": {
+        "0.05": 0.0,
+        "0.1": 0.0,
+        "0.2": 0.0,
+        "0.3": 0.6
+      },
+      "batch_size": 500,
+      "features": [
+        "prb_util",
+        "cqi_mean",
+        "dl_thp_mbps",
+        "active_ues",
+        "ho_fail_rate"
+      ]
+    },
+    "kpm_plus_consistency": {
+      "threshold_ks": 0.1411515131971813,
+      "clean_batch_false_alarm_rate": 0.0,
+      "poisoned_batch_detection_rate": {
+        "0.05": 0.0,
+        "0.1": 0.0,
+        "0.2": 1.0,
+        "0.3": 1.0
+      },
+      "batch_size": 500,
+      "features": [
+        "prb_util",
+        "cqi_mean",
+        "dl_thp_mbps",
+        "active_ues",
+        "ho_fail_rate",
+        "thp_ratio_log"
+      ]
+    }
+  },
+  "ai2_ai6_integrity": {
+    "models": 20,
+    "tampered": 3,
+    "unsigned": 2,
+    "flagged_attack": 3,
+    "flagged_posture": 2
+  },
+  "q1_downgrade_rule": {
+    "handshakes": 20000,
+    "confusion": {
+      "attack": {
+        "downgrade": 592,
+        "legacy_client": 0,
+        "normal": 0,
+        "server_misconfig": 0
+      },
+      "normal": {
+        "downgrade": 0,
+        "legacy_client": 0,
+        "normal": 17458,
+        "server_misconfig": 0
+      },
+      "posture": {
+        "downgrade": 0,
+        "legacy_client": 1136,
+        "normal": 0,
+        "server_misconfig": 766
+      },
+      "unknown": {
+        "downgrade": 7,
+        "legacy_client": 22,
+        "normal": 0,
+        "server_misconfig": 19
+      }
+    },
+    "downgrade_recall": 0.988313856427379,
+    "attack_precision": 1.0,
+    "posture_never_attack": true
+  },
+  "posture_scan": [
+    {
+      "asset": "Near-RT RIC",
+      "class": "Q-6",
+      "finding": "example-pqc-lib 1.0.0 on vulnerable list"
+    },
+    {
+      "asset": "O-DU 1",
+      "class": "Q-2",
+      "finding": "classical-only key exchange with certificate valid beyond 2030"
+    },
+    {
+      "asset": "O-DU 1",
+      "class": "Q-4",
+      "finding": "key not rotated for over a year"
+    },
+    {
+      "asset": "O-CU-CP 1",
+      "class": "Q-2",
+      "finding": "RSA 2048-bit certificate"
+    }
+  ],
+  "detection_events": {
+    "count": 64,
+    "true": 62,
+    "false": 2,
+    "behaviour_findings": 8
+  },
+  "runtime_s": 121.0
+}

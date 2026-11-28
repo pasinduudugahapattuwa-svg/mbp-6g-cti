@@ -1,0 +1,31 @@
+{
+ "windows": 246,
+ "pure_windows": 240,
+ "batch_threshold": 0.5256367936971861,
+ "k": 20,
+ "clean_windows": 216,
+ "clean_false_alarm_rate": 0.0,
+ "min_windows": 1,
+ "clean_false_alarms_after_rule": 0,
+ "clean_false_alarm_rate_after_rule": 0.0,
+ "per_class": {
+  "depolarizing_noise": {
+   "windows": 8,
+   "detected": 1.0,
+   "alarmed": 1.0,
+   "technique_correct": 1.0
+  },
+  "gate_insertion": {
+   "windows": 8,
+   "detected": 1.0,
+   "alarmed": 1.0,
+   "technique_correct": 1.0
+  },
+  "thermal_relaxation": {
+   "windows": 8,
+   "detected": 0.625,
+   "alarmed": 0.625,
+   "technique_correct": 1.0
+  }
+ }
+}

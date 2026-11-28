@@ -1,0 +1,20 @@
+Run folder: /home/netslab/mbp_tb/data/w11-commission
+[1;32m[ok][0m 5GC container running
+[1;32m[ok][0m RIC containers running (>= 6)
+[1;32m[ok][0m gNB process
+[1;32m[ok][0m srsUE process
+[1;32m[ok][0m E2 connection to RIC (gNB log)
+[1;32m[ok][0m UE tun_srsue has 10.45.1.2
+[1;32m[ok][0m UE -> UPF ping
+[1;32m[ok][0m KPM reports arriving (<20 s old)
+[1;32m[ok][0m RIC sensor writing
+[1;32m[ok][0m Network sensor writing
+[1;32m[ok][0m ML service answering
+[1;32m[ok][0m ML requests logged
+[1;32m[ok][0m PQC endpoint (hybrid) up
+[1;32m[ok][0m PQC endpoint (classical) up
+[1;32m[ok][0m PQC handshakes negotiated ML-KEM
+[1;32m[ok][0m OpenCTI GraphQL
+
+{"t": 1795545421.2138224, "t_iso": "2026-11-24T18:37:01.213Z", "e2_node": "stdout", "metrics": {"DRB.UEThpDl": 42.0, "DRB.UEThpUl": 2099.0}}
+[1;32m[ok][0m ALL CHECKS PASSED

@@ -1,0 +1,123 @@
+{
+ "attack_instances": 9,
+ "detected": 9,
+ "technique_correct": 9,
+ "incidents": 9,
+ "true_incidents": 9,
+ "false_incidents": 0,
+ "incidents_covering_several_attacks": 0,
+ "incidents_with_stray_alarms": 0,
+ "false_incidents_during_benign_controls": 0,
+ "benign_control_instances": 3,
+ "false_incidents_by_family": {},
+ "by_family": {
+  "ai": {
+   "instances": 3,
+   "detected": 3,
+   "technique_correct": 3,
+   "incidents": 3,
+   "false_incidents": 0,
+   "merged_attacks": 0,
+   "stray_alarms": 0
+  },
+  "classical": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "false_incidents": 0,
+   "merged_attacks": 0,
+   "stray_alarms": 0
+  },
+  "pqc": {
+   "instances": 2,
+   "detected": 2,
+   "technique_correct": 2,
+   "incidents": 2,
+   "false_incidents": 0,
+   "merged_attacks": 0,
+   "stray_alarms": 0
+  },
+  "quantum": {
+   "instances": 3,
+   "detected": 3,
+   "technique_correct": 3,
+   "incidents": 3,
+   "false_incidents": 0,
+   "merged_attacks": 0,
+   "stray_alarms": 0
+  }
+ },
+ "incident_precision": 1.0,
+ "instance_recall": 1.0,
+ "f1": 1.0,
+ "time_to_detect_s": {
+  "median": 33.83057522773743,
+  "p95": 44.58687129020691
+ },
+ "per_scenario": {
+  "bulk_capture": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 31.8
+  },
+  "evasion": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 34.0
+  },
+  "ml_dos": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 19.0
+  },
+  "model_extraction": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 25.6
+  },
+  "pqc_downgrade": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 42.4
+  },
+  "quantum_depolarizing_noise": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 33.8
+  },
+  "quantum_gate_insertion": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 35.0
+  },
+  "quantum_thermal_relaxation": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 46.0
+  },
+  "rogue_xapp": {
+   "instances": 1,
+   "detected": 1,
+   "technique_correct": 1,
+   "incidents": 1,
+   "median_ttd_s": 10.3
+  }
+ }
+}

@@ -1,0 +1,4 @@
+incident,technique,family,site,asset,events,updates,severity,matched_indicators,repeat,co_occurring,first,last,true_event_share,technique_correct
+incident--2b1b2bd5-5bd4-56ae-8769-3ea681719e15,pqc_abnormal,pqc,srsran-tb-1,pqc-endpoint-1,5,4,4,0,False,0,2026-11-24 18:55:54.261176825+00:00,2026-11-24 18:58:24.261176825+00:00,0.0,0.0
+incident--35989b76-d192-54b6-9430-2901678ed0ab,rogue_xapp_e2,classical,srsran-tb-1,ric-1,5,4,3,0,False,0,2026-11-24 18:58:54.261176825+00:00,2026-11-24 19:01:24.261176825+00:00,0.2,0.0
+incident--928ce05e-978c-52f7-9f45-9f108211b0b0,gate_insertion,quantum,srsran-tb-1,quantum-backend-1,9,8,3,0,False,0,2026-11-24 19:02:29.611069679+00:00,2026-11-24 19:05:28.824647903+00:00,1.0,1.0

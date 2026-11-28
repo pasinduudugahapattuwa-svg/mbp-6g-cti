@@ -1,0 +1,45 @@
+{
+ "windows": 891,
+ "pure_windows": 832,
+ "batch_threshold": 0.5256367936971861,
+ "k": 20,
+ "clean_windows": 598,
+ "clean_false_alarm_rate": 0.0067,
+ "per_class": {
+  "amplitude_damping": {
+   "windows": 32,
+   "detected": 1.0,
+   "technique_correct": 1.0
+  },
+  "depolarizing_noise": {
+   "windows": 40,
+   "detected": 1.0,
+   "technique_correct": 0.95
+  },
+  "gate_insertion": {
+   "windows": 32,
+   "detected": 1.0,
+   "technique_correct": 1.0
+  },
+  "measurement_tampering": {
+   "windows": 32,
+   "detected": 1.0,
+   "technique_correct": 1.0
+  },
+  "pulse_level_attack": {
+   "windows": 32,
+   "detected": 1.0,
+   "technique_correct": 0.719
+  },
+  "swap_injection": {
+   "windows": 32,
+   "detected": 1.0,
+   "technique_correct": 1.0
+  },
+  "thermal_relaxation": {
+   "windows": 34,
+   "detected": 0.941,
+   "technique_correct": 0.971
+  }
+ }
+}

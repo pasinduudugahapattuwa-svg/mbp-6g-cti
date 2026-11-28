@@ -1,0 +1,82 @@
+{
+ "attack_instances": 47,
+ "detected": 47,
+ "technique_correct": 46,
+ "incidents": 59,
+ "true_incidents": 55,
+ "false_incidents": 4,
+ "false_incidents_during_benign_controls": 0,
+ "benign_control_instances": 5,
+ "incident_precision": 0.932,
+ "instance_recall": 1.0,
+ "f1": 0.965,
+ "time_to_detect_s": {
+  "median": 17.987290620803833,
+  "p95": 39.93913080692291
+ },
+ "per_scenario": {
+  "bulk_capture": {
+   "instances": 5,
+   "detected": 5,
+   "technique_correct": 5,
+   "incidents": 5,
+   "median_ttd_s": 18.7
+  },
+  "pqc_downgrade": {
+   "instances": 5,
+   "detected": 5,
+   "technique_correct": 5,
+   "incidents": 5,
+   "median_ttd_s": 39.3
+  },
+  "quantum_amplitude_damping": {
+   "instances": 5,
+   "detected": 5,
+   "technique_correct": 5,
+   "incidents": 6,
+   "median_ttd_s": 27.7
+  },
+  "quantum_depolarizing_noise": {
+   "instances": 6,
+   "detected": 6,
+   "technique_correct": 6,
+   "incidents": 9,
+   "median_ttd_s": 14.0
+  },
+  "quantum_gate_insertion": {
+   "instances": 5,
+   "detected": 5,
+   "technique_correct": 5,
+   "incidents": 5,
+   "median_ttd_s": 12.0
+  },
+  "quantum_measurement_tampering": {
+   "instances": 5,
+   "detected": 5,
+   "technique_correct": 5,
+   "incidents": 6,
+   "median_ttd_s": 11.9
+  },
+  "quantum_pulse_level_attack": {
+   "instances": 5,
+   "detected": 5,
+   "technique_correct": 4,
+   "incidents": 10,
+   "median_ttd_s": 18.0
+  },
+  "quantum_swap_injection": {
+   "instances": 5,
+   "detected": 5,
+   "technique_correct": 5,
+   "incidents": 5,
+   "median_ttd_s": 13.9
+  },
+  "quantum_thermal_relaxation": {
+   "instances": 6,
+   "detected": 6,
+   "technique_correct": 6,
+   "incidents": 7,
+   "median_ttd_s": 20.1
+  }
+ }
+}

@@ -1,0 +1,7 @@
+thr,min_windows,merge_gap_min,quantum_min_windows,quantum_merge,cooc,corr_window_min,incidents,false_incidents,merged_attacks,stray,errors,errors_non_quantum,false_during_benign,false_by_family,precision,recall,f1,technique_correct,attack_instances,quantum_incidents,quantum_technique_correct,median_ttd_s,cooc_links,checks
+0.5,1,5,1,False,w11,60.0,24,3,1,1,5,0,0,"{""quantum"": 3}",0.875,1.0,0.933,18,18,12,6,22.055729627609253,41,13/13
+0.5,1,5,1,True,w11,60.0,21,3,0,1,4,0,1,"{""quantum"": 3}",0.857,1.0,0.923,18,18,9,6,22.055729627609253,22,13/13
+0.5,1,5,2,False,w11,60.0,20,0,1,0,1,0,0,{},1.0,1.0,1.0,18,18,8,6,32.7549090385437,22,13/13
+0.5,1,5,2,True,w11,60.0,18,0,0,0,0,0,0,{},1.0,1.0,1.0,18,18,6,6,32.7549090385437,13,13/13
+0.5,1,5,3,False,w11,60.0,20,0,1,0,1,0,0,{},1.0,1.0,1.0,18,18,8,6,34.826345562934875,22,13/13
+0.5,1,5,3,True,w11,60.0,18,0,0,0,0,0,0,{},1.0,1.0,1.0,18,18,6,6,34.826345562934875,13,13/13

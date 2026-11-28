@@ -1,0 +1,54 @@
+{
+ "attack_instances": 35,
+ "detected": 35,
+ "technique_correct": 35,
+ "incidents": 35,
+ "true_incidents": 35,
+ "false_incidents": 0,
+ "false_incidents_during_benign_controls": 0,
+ "benign_control_instances": 14,
+ "incident_precision": 1.0,
+ "instance_recall": 1.0,
+ "f1": 1.0,
+ "time_to_detect_s": {
+  "median": 26.9012451171875,
+  "p95": 29.333732271194457
+ },
+ "per_scenario": {
+  "e2_subscription_flood": {
+   "instances": 7,
+   "detected": 7,
+   "technique_correct": 7,
+   "incidents": 7,
+   "median_ttd_s": 23.7
+  },
+  "evasion": {
+   "instances": 7,
+   "detected": 7,
+   "technique_correct": 7,
+   "incidents": 7,
+   "median_ttd_s": 29.2
+  },
+  "ml_dos": {
+   "instances": 7,
+   "detected": 7,
+   "technique_correct": 7,
+   "incidents": 7,
+   "median_ttd_s": 23.9
+  },
+  "model_extraction": {
+   "instances": 7,
+   "detected": 7,
+   "technique_correct": 7,
+   "incidents": 7,
+   "median_ttd_s": 26.9
+  },
+  "rogue_xapp": {
+   "instances": 7,
+   "detected": 7,
+   "technique_correct": 7,
+   "incidents": 7,
+   "median_ttd_s": 23.8
+  }
+ }
+}

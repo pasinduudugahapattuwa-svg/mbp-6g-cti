@@ -1,0 +1,124 @@
+{
+  "summary": {
+    "bundle": "reference_results/cti_dataset_v1_3_bundle.json",
+    "objects": 1457,
+    "by_type": {
+      "identity": 2,
+      "extension-definition": 5,
+      "infrastructure": 20,
+      "software": 1,
+      "vulnerability": 1,
+      "attack-pattern": 24,
+      "course-of-action": 6,
+      "indicator": 10,
+      "ipv4-addr": 25,
+      "network-traffic": 3,
+      "observed-data": 251,
+      "incident": 115,
+      "sighting": 51,
+      "note": 7,
+      "relationship": 686,
+      "file": 1,
+      "domain-name": 2,
+      "report": 1,
+      "x509-certificate": 2,
+      "x-detection-window": 244
+    },
+    "checks_passed": 13,
+    "checks_total": 13,
+    "stix2_version": "3.0.2"
+  },
+  "checks": {
+    "1_parse_round_trip": {
+      "checked": 1457,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "2_pattern_syntax": {
+      "checked": 10,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "3_relationship_validity": {
+      "checked": 686,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "4_referential_integrity": {
+      "checked": 1457,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "5_label_policy": {
+      "checked": 1457,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "6_extension_completeness": {
+      "checked": 20,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "7_ai_digest_semantics": {
+      "checked": 1,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "8_week2_relationship_chain": {
+      "checked": 6,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "9_incident_context": {
+      "checked": 115,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "10_quantum_evidence_no_leakage": {
+      "checked": 0,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "11_no_duplicate_pipeline_incidents": {
+      "checked": 110,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "12_promotion_needs_analyst_note": {
+      "checked": 0,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    },
+    "13_versions_move_forward": {
+      "checked": 1179,
+      "failed": 0,
+      "pass": true,
+      "failures": [],
+      "note": ""
+    }
+  }
+}

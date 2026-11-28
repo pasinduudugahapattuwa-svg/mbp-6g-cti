@@ -1,0 +1,83 @@
+prior intelligence pushed to OpenCTI: 194 objects in 3 s
+[2026-11-27T18:30:15.983Z] created  rogue_xapp_e2          incident--ee9cb362-a5ea-5fef-b938-a0b93445f6ac  detect->query 0.512 s (wait 0.449, prep 0.002, incident import 0.054; full context 0.59 s)
+[2026-11-27T18:30:45.572Z] updated  rogue_xapp_e2          incident--ee9cb362-a5ea-5fef-b938-a0b93445f6ac  detect->query 0.082 s (wait 0.039, prep 0.002, incident import 0.034; full context 0.107 s)
+[2026-11-27T18:31:15.662Z] updated  rogue_xapp_e2          incident--ee9cb362-a5ea-5fef-b938-a0b93445f6ac  detect->query 0.087 s (wait 0.042, prep 0.001, incident import 0.036; full context 0.113 s)
+[2026-11-27T18:31:45.748Z] updated  rogue_xapp_e2          incident--ee9cb362-a5ea-5fef-b938-a0b93445f6ac  detect->query 0.076 s (wait 0.035, prep 0.001, incident import 0.034; full context 0.1 s)
+[2026-11-27T18:32:16.337Z] updated  rogue_xapp_e2          incident--ee9cb362-a5ea-5fef-b938-a0b93445f6ac  detect->query 0.529 s (wait 0.484, prep 0.001, incident import 0.037; full context 0.553 s)
+[2026-11-27T18:32:40.481Z] created  gate_insertion         incident--20755e39-fe70-537a-9be3-67c02a43c2fc  detect->query 0.215 s (wait 0.164, prep 0.002, incident import 0.042; full context 0.293 s)
+[2026-11-27T18:33:00.566Z] updated  gate_insertion         incident--20755e39-fe70-537a-9be3-67c02a43c2fc  detect->query 0.298 s (wait 0.255, prep 0.001, incident import 0.034; full context 0.323 s)
+[2026-11-27T18:33:20.649Z] updated  gate_insertion         incident--20755e39-fe70-537a-9be3-67c02a43c2fc  detect->query 0.329 s (wait 0.286, prep 0.001, incident import 0.034; full context 0.352 s)
+[2026-11-27T18:33:40.734Z] updated  gate_insertion         incident--20755e39-fe70-537a-9be3-67c02a43c2fc  detect->query 0.357 s (wait 0.31, prep 0.001, incident import 0.038; full context 0.379 s)
+[2026-11-27T18:34:36.397Z] created  model_extraction       incident--272af393-c527-5a30-a923-4853eea3296a  detect->query 0.124 s (wait 0.075, prep 0.002, incident import 0.039; full context 0.201 s)
+[2026-11-27T18:35:06.486Z] updated  model_extraction       incident--272af393-c527-5a30-a923-4853eea3296a  detect->query 0.161 s (wait 0.12, prep 0.001, incident import 0.033; full context 0.189 s)
+[2026-11-27T18:35:36.574Z] updated  model_extraction       incident--272af393-c527-5a30-a923-4853eea3296a  detect->query 0.116 s (wait 0.079, prep 0.002, incident import 0.027; full context 0.143 s)
+stopping: writing final outputs
+final push: 1 objects
+{
+ "runs": [
+  "w16-check"
+ ],
+ "pipeline": "mbp-ai-cti-pipeline-1.0",
+ "merge_gap_min": 5.0,
+ "corr_window_min": 2.0,
+ "cooc": "damped",
+ "quantum_merge": true,
+ "quantum_gap_min": 2.0,
+ "stats": {
+  "incidents_created": 3,
+  "events": 12,
+  "indicators_updated": 0,
+  "incidents_updated": 9
+ },
+ "incidents": 3,
+ "co_occurrence_links_unique": 0,
+ "incidents_by_technique": {
+  "gate_insertion": 1,
+  "model_extraction": 1,
+  "rogue_xapp_e2": 1
+ },
+ "pipeline_latency_ms": {
+  "median": 0.9869935001916019,
+  "p95": 1.4923104989065903,
+  "max": 1.617583999177441
+ },
+ "offline_checks": "13/13",
+ "failed_checks": [],
+ "detect_to_query_s": {
+  "n": 12,
+  "median": 0.188,
+  "p95": 0.5196500000000001,
+  "max": 0.529
+ },
+ "detect_to_full_context_s": {
+  "n": 12,
+  "median": 0.247,
+  "p95": 0.56965,
+  "max": 0.59
+ },
+ "detect_to_ingest_s": {
+  "n": 12,
+  "median": 0.14200000000000002,
+  "p95": 0.46475,
+  "max": 0.484
+ },
+ "prep_s": {
+  "n": 12,
+  "median": 0.001,
+  "p95": 0.002,
+  "max": 0.002
+ },
+ "incident_import_s": {
+  "n": 12,
+  "median": 0.035,
+  "p95": 0.04739999999999999,
+  "max": 0.054
+ },
+ "context_import_s": {
+  "n": 12,
+  "median": 0.026000000000000002,
+  "p95": 0.078,
+  "max": 0.078
+ },
+ "w2_target_p95_lt_5s": true
+}

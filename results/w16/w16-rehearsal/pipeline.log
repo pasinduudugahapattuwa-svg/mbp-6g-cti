@@ -1,0 +1,108 @@
+prior intelligence pushed to OpenCTI: 194 objects in 3 s
+[2026-11-27T17:48:59.828Z] created  ml_dos                 incident--229fc894-6648-59f2-b6e8-e27e79866af3  detect->query 0.316 s (wait 0.249, prep 0.002, incident import 0.053; full context 0.41 s)
+[2026-11-27T17:49:29.913Z] updated  ml_dos                 incident--229fc894-6648-59f2-b6e8-e27e79866af3  detect->query 0.271 s (wait 0.229, prep 0.001, incident import 0.034; full context 0.296 s)
+[2026-11-27T17:49:59.995Z] updated  ml_dos                 incident--229fc894-6648-59f2-b6e8-e27e79866af3  detect->query 0.069 s (wait 0.029, prep 0.001, incident import 0.032; full context 0.095 s)
+[2026-11-27T17:54:20.788Z] created  measurement_tampering  incident--87549d23-e060-5c6b-a006-c8e7570c58b6  detect->query 0.181 s (wait 0.129, prep 0.002, incident import 0.043; full context 0.284 s)
+[2026-11-27T17:54:40.875Z] updated  measurement_tampering  incident--87549d23-e060-5c6b-a006-c8e7570c58b6  detect->query 0.239 s (wait 0.193, prep 0.001, incident import 0.037; full context 0.266 s)
+[2026-11-27T17:55:00.955Z] updated  measurement_tampering  incident--87549d23-e060-5c6b-a006-c8e7570c58b6  detect->query 0.218 s (wait 0.178, prep 0.001, incident import 0.031; full context 0.242 s)
+[2026-11-27T17:55:51.068Z] updated  measurement_tampering  incident--87549d23-e060-5c6b-a006-c8e7570c58b6  detect->query 30.207 s (wait 0.15, prep 0.002, incident import 0.012; full context 30.247 s)
+[2026-11-27T17:57:05.246Z] created  pqc_abnormal           incident--af20ff4f-7cb0-5777-8733-488e1bb9cf73  detect->query 0.367 s (wait 0.321, prep 0.002, incident import 0.036; full context 0.45 s)
+[2026-11-27T17:57:35.348Z] updated  pqc_abnormal           incident--af20ff4f-7cb0-5777-8733-488e1bb9cf73  detect->query 0.152 s (wait 0.104, prep 0.002, incident import 0.038; full context 0.183 s)
+[2026-11-27T17:58:05.944Z] updated  pqc_abnormal           incident--af20ff4f-7cb0-5777-8733-488e1bb9cf73  detect->query 0.398 s (wait 0.354, prep 0.002, incident import 0.035; full context 0.426 s)
+[2026-11-27T17:59:06.623Z] created  rogue_xapp_e2          incident--d2c49645-6913-51f8-b122-91fa9deb02dc  detect->query 0.278 s (wait 0.228, prep 0.003, incident import 0.04; full context 0.363 s)
+[2026-11-27T18:00:06.722Z] updated  rogue_xapp_e2          incident--d2c49645-6913-51f8-b122-91fa9deb02dc  detect->query 30.04 s (wait 0.006, prep 0.002, incident import 0.015; full context 30.085 s)
+[2026-11-27T18:00:37.369Z] updated  rogue_xapp_e2          incident--d2c49645-6913-51f8-b122-91fa9deb02dc  detect->query 30.311 s (wait 0.21, prep 0.002, incident import 0.015; full context 30.353 s)
+[2026-11-27T18:01:08.034Z] updated  rogue_xapp_e2          incident--d2c49645-6913-51f8-b122-91fa9deb02dc  detect->query 30.615 s (wait 0.494, prep 0.002, incident import 0.017; full context 30.652 s)
+[2026-11-27T18:01:38.671Z] updated  rogue_xapp_e2          incident--d2c49645-6913-51f8-b122-91fa9deb02dc  detect->query 30.867 s (wait 0.769, prep 0.002, incident import 0.012; full context 30.902 s)
+[2026-11-27T18:04:39.914Z] created  thermal_relaxation     incident--7a1a3f1f-bef2-5dc3-886d-55b5cf77f3d1  detect->query 0.254 s (wait 0.211, prep 0.002, incident import 0.035; full context 0.333 s)
+[2026-11-27T18:07:02.629Z] created  evasion                incident--234c8385-8dfb-5640-b2b9-e330b223e6cc  detect->query 0.204 s (wait 0.161, prep 0.003, incident import 0.034; full context 0.278 s)
+[2026-11-27T18:07:33.224Z] updated  evasion                incident--234c8385-8dfb-5640-b2b9-e330b223e6cc  detect->query 0.411 s (wait 0.366, prep 0.002, incident import 0.036; full context 0.437 s)
+[2026-11-27T18:08:03.316Z] updated  evasion                incident--234c8385-8dfb-5640-b2b9-e330b223e6cc  detect->query 0.089 s (wait 0.048, prep 0.003, incident import 0.032; full context 0.115 s)
+[2026-11-27T18:09:35.115Z] created  bulk_capture           incident--d85d6526-7fb4-553d-a841-76327f3d67df  detect->query 0.454 s (wait 0.408, prep 0.003, incident import 0.036; full context 0.642 s)
+[2026-11-27T18:10:05.348Z] updated  bulk_capture           incident--d85d6526-7fb4-553d-a841-76327f3d67df  detect->query 0.308 s (wait 0.259, prep 0.003, incident import 0.039; full context 0.466 s)
+[2026-11-27T18:10:35.571Z] updated  bulk_capture           incident--d85d6526-7fb4-553d-a841-76327f3d67df  detect->query 0.091 s (wait 0.056, prep 0.003, incident import 0.025; full context 0.253 s)
+[2026-11-27T18:12:03.789Z] created  gate_insertion         incident--a80931b9-9c15-5249-86ea-8d86105611eb  detect->query 0.337 s (wait 0.298, prep 0.003, incident import 0.029; full context 0.447 s)
+[2026-11-27T18:12:23.908Z] updated  gate_insertion         incident--a80931b9-9c15-5249-86ea-8d86105611eb  detect->query 0.31 s (wait 0.264, prep 0.004, incident import 0.035; full context 0.362 s)
+[2026-11-27T18:12:44.020Z] updated  gate_insertion         incident--a80931b9-9c15-5249-86ea-8d86105611eb  detect->query 0.221 s (wait 0.176, prep 0.003, incident import 0.035; full context 0.266 s)
+[2026-11-27T18:13:34.182Z] updated  gate_insertion         incident--a80931b9-9c15-5249-86ea-8d86105611eb  detect->query 30.16 s (wait 0.079, prep 0.002, incident import 0.017; full context 30.222 s)
+[2026-11-27T18:17:01.477Z] created  model_extraction       incident--bc1f5d00-470a-57a6-87d2-55d050d05c98  detect->query 0.501 s (wait 0.457, prep 0.003, incident import 0.034; full context 0.592 s)
+[2026-11-27T18:17:31.598Z] updated  model_extraction       incident--bc1f5d00-470a-57a6-87d2-55d050d05c98  detect->query 0.233 s (wait 0.189, prep 0.003, incident import 0.035; full context 0.282 s)
+[2026-11-27T18:18:02.214Z] updated  model_extraction       incident--bc1f5d00-470a-57a6-87d2-55d050d05c98  detect->query 0.386 s (wait 0.346, prep 0.003, incident import 0.031; full context 0.432 s)
+stopping: writing final outputs
+final push: 2 objects
+{
+ "runs": [
+  "w16-rehearsal"
+ ],
+ "pipeline": "mbp-ai-cti-pipeline-1.0",
+ "merge_gap_min": 5.0,
+ "corr_window_min": 2.0,
+ "cooc": "damped",
+ "quantum_merge": true,
+ "quantum_gap_min": 2.0,
+ "stats": {
+  "incidents_created": 9,
+  "events": 29,
+  "indicators_updated": 1,
+  "incidents_updated": 20,
+  "sightings_created": 1,
+  "sightings_updated": 2
+ },
+ "incidents": 9,
+ "co_occurrence_links_unique": 0,
+ "incidents_by_technique": {
+  "bulk_capture": 1,
+  "evasion": 1,
+  "gate_insertion": 1,
+  "measurement_tampering": 1,
+  "ml_dos": 1,
+  "model_extraction": 1,
+  "pqc_abnormal": 1,
+  "rogue_xapp_e2": 1,
+  "thermal_relaxation": 1
+ },
+ "pipeline_latency_ms": {
+  "median": 1.0510769998290925,
+  "p95": 1.5320624001105898,
+  "max": 1.7791840000427328
+ },
+ "offline_checks": "13/13",
+ "failed_checks": [],
+ "detect_to_query_s": {
+  "n": 29,
+  "median": 0.31,
+  "p95": 30.493399999999998,
+  "max": 30.867
+ },
+ "detect_to_full_context_s": {
+  "n": 29,
+  "median": 0.41,
+  "p95": 30.5324,
+  "max": 30.902
+ },
+ "detect_to_ingest_s": {
+  "n": 29,
+  "median": 0.211,
+  "p95": 0.4791999999999999,
+  "max": 0.769
+ },
+ "prep_s": {
+  "n": 29,
+  "median": 0.002,
+  "p95": 0.003,
+  "max": 0.004
+ },
+ "incident_import_s": {
+  "n": 29,
+  "median": 0.034,
+  "p95": 0.04179999999999999,
+  "max": 0.053
+ },
+ "context_import_s": {
+  "n": 29,
+  "median": 0.046,
+  "p95": 0.1608,
+  "max": 0.188
+ },
+ "w2_target_p95_lt_5s": false
+}
