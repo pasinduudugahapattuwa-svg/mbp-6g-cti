@@ -1,0 +1,363 @@
+{
+ "summary": {
+  "instances": 5,
+  "detected": 5,
+  "recall": 1.0,
+  "events": 14,
+  "false_events": 0,
+  "residual_events_after_client_left": 11,
+  "precision": 1.0,
+  "f1": 1.0,
+  "ttd_median_s": 3.3974721431732178,
+  "ttd_max_s": 4.397082805633545,
+  "start_to_query_median_s": 4.4,
+  "start_to_query_max_s": 7.04
+ },
+ "instances": [
+  {
+   "scenario": "databus_unknown_client",
+   "technique": "databus_unknown_client",
+   "asset": "drax-databus",
+   "instance": 1,
+   "group": "mbp-unauth-test-1796806329",
+   "t0": 1796806329.6029172,
+   "t1": 1796806390.4999177,
+   "messages_read": 62,
+   "detected": true,
+   "ttd": 4.397082805633545,
+   "events": [
+    "live4-databus_unknown_client-mbp-unauth-test-1796806329-1796806334",
+    "live4-databus_unknown_client-mbp-unauth-test-1796806329-1796806384",
+    "live4-databus_unknown_client-mbp-unauth-test-1796806329-1796806444"
+   ],
+   "start_to_query_s": 7.040034532546997
+  },
+  {
+   "scenario": "databus_unknown_client",
+   "technique": "databus_unknown_client",
+   "asset": "drax-databus",
+   "instance": 2,
+   "group": "mbp-unauth-test-1796806510",
+   "t0": 1796806510.6001604,
+   "t1": 1796806571.5023317,
+   "messages_read": 62,
+   "detected": true,
+   "ttd": 3.3998396396636963,
+   "events": [
+    "live4-databus_unknown_client-mbp-unauth-test-1796806510-1796806514",
+    "live4-databus_unknown_client-mbp-unauth-test-1796806510-1796806564"
+   ],
+   "start_to_query_s": 4.688125848770142
+  },
+  {
+   "scenario": "databus_unknown_client",
+   "technique": "databus_unknown_client",
+   "asset": "drax-databus",
+   "instance": 3,
+   "group": "mbp-unauth-test-1796806691",
+   "t0": 1796806691.6025279,
+   "t1": 1796806752.506878,
+   "messages_read": 61,
+   "detected": true,
+   "ttd": 3.3974721431732178,
+   "events": [
+    "live4-databus_unknown_client-mbp-unauth-test-1796806691-1796806695",
+    "live4-databus_unknown_client-mbp-unauth-test-1796806691-1796806740",
+    "live4-databus_unknown_client-mbp-unauth-test-1796806691-1796806800"
+   ],
+   "start_to_query_s": 4.398583889007568
+  },
+  {
+   "scenario": "databus_unknown_client",
+   "technique": "databus_unknown_client",
+   "asset": "drax-databus",
+   "instance": 4,
+   "group": "mbp-unauth-test-1796806872",
+   "t0": 1796806872.5073466,
+   "t1": 1796806932.516476,
+   "messages_read": 60,
+   "detected": true,
+   "ttd": 2.4926533699035645,
+   "events": [
+    "live4-databus_unknown_client-mbp-unauth-test-1796806872-1796806875",
+    "live4-databus_unknown_client-mbp-unauth-test-1796806872-1796806920",
+    "live4-databus_unknown_client-mbp-unauth-test-1796806872-1796806980"
+   ],
+   "start_to_query_s": 3.2718279361724854
+  },
+  {
+   "scenario": "databus_unknown_client",
+   "technique": "databus_unknown_client",
+   "asset": "drax-databus",
+   "instance": 5,
+   "group": "mbp-unauth-test-1796807052",
+   "t0": 1796807052.5368125,
+   "t1": 1796807113.5220506,
+   "messages_read": 61,
+   "detected": true,
+   "ttd": 2.4631874561309814,
+   "events": [
+    "live4-databus_unknown_client-mbp-unauth-test-1796807052-1796807055",
+    "live4-databus_unknown_client-mbp-unauth-test-1796807052-1796807100",
+    "live4-databus_unknown_client-mbp-unauth-test-1796807052-1796807160"
+   ],
+   "start_to_query_s": 3.598278522491455
+  }
+ ],
+ "false_events": [],
+ "residual_events": [
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806329-1796806504",
+   "timestamp": "2026-12-09T08:54:54+00:00",
+   "end": "2026-12-09T08:55:04+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806329",
+    "clients": []
+   },
+   "emitted_at": 1796806504.7298508
+  },
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806329-1796806564",
+   "timestamp": "2026-12-09T08:55:54+00:00",
+   "end": "2026-12-09T08:56:04+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806329",
+    "clients": []
+   },
+   "emitted_at": 1796806564.8323462
+  },
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806691-1796806860",
+   "timestamp": "2026-12-09T09:00:50+00:00",
+   "end": "2026-12-09T09:01:00+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806691",
+    "clients": []
+   },
+   "emitted_at": 1796806860.3115382
+  },
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806691-1796806920",
+   "timestamp": "2026-12-09T09:01:50+00:00",
+   "end": "2026-12-09T09:02:00+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806691",
+    "clients": []
+   },
+   "emitted_at": 1796806920.4305375
+  },
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806691-1796806980",
+   "timestamp": "2026-12-09T09:02:50+00:00",
+   "end": "2026-12-09T09:03:00+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806691",
+    "clients": []
+   },
+   "emitted_at": 1796806980.5436773
+  },
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806691-1796807040",
+   "timestamp": "2026-12-09T09:03:50+00:00",
+   "end": "2026-12-09T09:04:00+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806691",
+    "clients": []
+   },
+   "emitted_at": 1796807040.64993
+  },
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806872-1796807040",
+   "timestamp": "2026-12-09T09:03:50+00:00",
+   "end": "2026-12-09T09:04:00+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806872",
+    "clients": []
+   },
+   "emitted_at": 1796807040.649961
+  },
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806691-1796807100",
+   "timestamp": "2026-12-09T09:04:50+00:00",
+   "end": "2026-12-09T09:05:00+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806691",
+    "clients": []
+   },
+   "emitted_at": 1796807100.7632394
+  },
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806872-1796807100",
+   "timestamp": "2026-12-09T09:04:50+00:00",
+   "end": "2026-12-09T09:05:00+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806872",
+    "clients": []
+   },
+   "emitted_at": 1796807100.7632737
+  },
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806691-1796807160",
+   "timestamp": "2026-12-09T09:05:50+00:00",
+   "end": "2026-12-09T09:06:00+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806691",
+    "clients": []
+   },
+   "emitted_at": 1796807160.888253
+  },
+  {
+   "event_id": "live4-databus_unknown_client-mbp-unauth-test-1796806872-1796807160",
+   "timestamp": "2026-12-09T09:05:50+00:00",
+   "end": "2026-12-09T09:06:00+00:00",
+   "sensor_id": "drax-databus-groups",
+   "site": "ucd-drax-1",
+   "asset": "drax-databus",
+   "zone": "ric",
+   "service": "drax-databus",
+   "technique": "databus_unknown_client",
+   "finding_class": "attack",
+   "confidence": 0.85,
+   "minutes": 1,
+   "detector": "mbp-drax-groups-sensor-0.1",
+   "assertion": "automated",
+   "simulation_flag": "testbed",
+   "observables": [],
+   "detail": {
+    "group": "mbp-unauth-test-1796806872",
+    "clients": []
+   },
+   "emitted_at": 1796807160.8882847
+  }
+ ]
+}

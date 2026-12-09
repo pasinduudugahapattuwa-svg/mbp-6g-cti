@@ -1,0 +1,160 @@
+{
+ "summary": {
+  "instances": 10,
+  "detected": 10,
+  "recall": 1.0,
+  "events": 10,
+  "false_events": 0,
+  "residual_events_after_client_left": 0,
+  "precision": 1.0,
+  "f1": 1.0,
+  "ttd_median_s": 0.0,
+  "ttd_max_s": 0.0,
+  "start_to_query_median_s": 3.12,
+  "start_to_query_max_s": 3.85
+ },
+ "instances": [
+  {
+   "scenario": "e2e_outage",
+   "technique": "ran_node_outage",
+   "asset": "du-e2e-test-1",
+   "instance": 1,
+   "t0": 1796808339.5591223,
+   "t1": 1796808344.5591223,
+   "detected": true,
+   "ttd": 0.0,
+   "events": [
+    "e2e1-ran_node_outage-du-e2e-test-1-1796808334"
+   ],
+   "start_to_query_s": 3.7898125648498535
+  },
+  {
+   "scenario": "e2e_outage",
+   "technique": "ran_node_outage",
+   "asset": "du-e2e-test-2",
+   "instance": 2,
+   "t0": 1796808399.5610847,
+   "t1": 1796808404.5610847,
+   "detected": true,
+   "ttd": 0.0,
+   "events": [
+    "e2e1-ran_node_outage-du-e2e-test-2-1796808394"
+   ],
+   "start_to_query_s": 3.216360569000244
+  },
+  {
+   "scenario": "e2e_outage",
+   "technique": "ran_node_outage",
+   "asset": "du-e2e-test-1",
+   "instance": 3,
+   "t0": 1796808459.5593119,
+   "t1": 1796808464.5593119,
+   "detected": true,
+   "ttd": 0.0,
+   "events": [
+    "e2e1-ran_node_outage-du-e2e-test-1-1796808454"
+   ],
+   "start_to_query_s": 2.83671236038208
+  },
+  {
+   "scenario": "e2e_outage",
+   "technique": "ran_node_outage",
+   "asset": "du-e2e-test-2",
+   "instance": 4,
+   "t0": 1796808519.5609772,
+   "t1": 1796808524.5609772,
+   "detected": true,
+   "ttd": 0.0,
+   "events": [
+    "e2e1-ran_node_outage-du-e2e-test-2-1796808514"
+   ],
+   "start_to_query_s": 3.1028597354888916
+  },
+  {
+   "scenario": "e2e_outage",
+   "technique": "ran_node_outage",
+   "asset": "du-e2e-test-1",
+   "instance": 5,
+   "t0": 1796808579.5610442,
+   "t1": 1796808584.5610442,
+   "detected": true,
+   "ttd": 0.0,
+   "events": [
+    "e2e1-ran_node_outage-du-e2e-test-1-1796808574"
+   ],
+   "start_to_query_s": 2.836975336074829
+  },
+  {
+   "scenario": "e2e_outage",
+   "technique": "ran_node_outage",
+   "asset": "du-e2e-test-2",
+   "instance": 6,
+   "t0": 1796808639.5610719,
+   "t1": 1796808644.5610719,
+   "detected": true,
+   "ttd": 0.0,
+   "events": [
+    "e2e1-ran_node_outage-du-e2e-test-2-1796808634"
+   ],
+   "start_to_query_s": 3.1331093311309814
+  },
+  {
+   "scenario": "e2e_outage",
+   "technique": "ran_node_outage",
+   "asset": "du-e2e-test-1",
+   "instance": 7,
+   "t0": 1796808699.5609722,
+   "t1": 1796808704.5609722,
+   "detected": true,
+   "ttd": 0.0,
+   "events": [
+    "e2e1-ran_node_outage-du-e2e-test-1-1796808694"
+   ],
+   "start_to_query_s": 3.0495572090148926
+  },
+  {
+   "scenario": "e2e_outage",
+   "technique": "ran_node_outage",
+   "asset": "du-e2e-test-2",
+   "instance": 8,
+   "t0": 1796808759.5609772,
+   "t1": 1796808764.5609772,
+   "detected": true,
+   "ttd": 0.0,
+   "events": [
+    "e2e1-ran_node_outage-du-e2e-test-2-1796808754"
+   ],
+   "start_to_query_s": 3.291799545288086
+  },
+  {
+   "scenario": "e2e_outage",
+   "technique": "ran_node_outage",
+   "asset": "du-e2e-test-1",
+   "instance": 9,
+   "t0": 1796808819.5609796,
+   "t1": 1796808824.5609796,
+   "detected": true,
+   "ttd": 0.0,
+   "events": [
+    "e2e1-ran_node_outage-du-e2e-test-1-1796808814"
+   ],
+   "start_to_query_s": 3.8505258560180664
+  },
+  {
+   "scenario": "e2e_outage",
+   "technique": "ran_node_outage",
+   "asset": "du-e2e-test-2",
+   "instance": 10,
+   "t0": 1796808879.5609717,
+   "t1": 1796808884.5609717,
+   "detected": true,
+   "ttd": 0.0,
+   "events": [
+    "e2e1-ran_node_outage-du-e2e-test-2-1796808874"
+   ],
+   "start_to_query_s": 2.8050501346588135
+  }
+ ],
+ "false_events": [],
+ "residual_events": []
+}

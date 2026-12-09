@@ -8,3 +8,11 @@ data/
 *.pcapng
 __pycache__/
 *.pyc
+
+# dRAX: secrets and raw testbed data
+.drax_digest_key
+*.env
+mbp_opencti_env.ps1
+drax_data/
+posture.json
+*_profile*.json

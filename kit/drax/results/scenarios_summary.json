@@ -1,0 +1,335 @@
+{
+ "recordings": {
+  "live": {
+   "windows": 4361,
+   "hours": 6.07
+  },
+  "live2": {
+   "windows": 4406,
+   "hours": 6.14
+  },
+  "live3": {
+   "windows": 3636,
+   "hours": 5.06
+  }
+ },
+ "seeds": 3,
+ "spacing_s": 600,
+ "profile": "C:\\Users\\user\\drax_data\\drax_profile.json",
+ "quiet_v0.2": {
+  "hours": 17.27,
+  "events": 0,
+  "events_per_hour": 0.0,
+  "by_technique": {}
+ },
+ "quiet_v0.1": {
+  "hours": 17.27,
+  "events": 0,
+  "events_per_hour": 0.0,
+  "by_technique": {}
+ },
+ "scenarios_v0.2": {
+  "ran_node_outage": {
+   "instances": 103,
+   "detected": 103,
+   "recall": 1.0,
+   "events": 187,
+   "false_events": 0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "ttd_median_s": 2.8288657665252686,
+   "ttd_p95_s": 28.80049705505371,
+   "false_events_during_other_scenarios": 0,
+   "false_events_outside_scenarios": 0
+  },
+  "rogue_ran_node": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "events": 142,
+   "false_events": 0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "ttd_median_s": 1.758523941040039,
+   "ttd_p95_s": 4.008032560348511,
+   "false_events_during_other_scenarios": 0,
+   "false_events_outside_scenarios": 0
+  },
+  "oran_config_change": {
+   "instances": 68,
+   "detected": 68,
+   "recall": 1.0,
+   "events": 152,
+   "false_events": 0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "ttd_median_s": 1.552817702293396,
+   "ttd_p95_s": 4.074110984802246,
+   "false_events_during_other_scenarios": 0,
+   "false_events_outside_scenarios": 0
+  },
+  "oran_config_burst": {
+   "instances": 33,
+   "detected": 28,
+   "recall": 0.8484848484848485,
+   "events": 32,
+   "false_events": 0,
+   "precision": 1.0,
+   "f1": 0.9180327868852458,
+   "ttd_median_s": 2.105898857116699,
+   "ttd_p95_s": 4.071056842803955,
+   "false_events_during_other_scenarios": 0,
+   "false_events_outside_scenarios": 0
+  },
+  "ran_mgmt_loss": {
+   "instances": 68,
+   "detected": 68,
+   "recall": 1.0,
+   "events": 68,
+   "false_events": 0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "ttd_median_s": 27.316415548324585,
+   "ttd_p95_s": 33.25114703178406,
+   "false_events_during_other_scenarios": 0,
+   "false_events_outside_scenarios": 0
+  },
+  "_overall": {
+   "instances": 306,
+   "detected": 301,
+   "recall": 0.9836601307189542,
+   "events": 581,
+   "false_events": 0,
+   "precision": 1.0,
+   "macro_f1": 0.9836065573770492,
+   "hours": 51.82,
+   "false_events_per_hour": 0.0
+  }
+ },
+ "variants_v0.2": {
+  "beacon_loss": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "ttd_median_s": 27.95354425907135,
+   "also_raised": {}
+  },
+  "cell_lock": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "ttd_median_s": 1.94774329662323,
+   "also_raised": {}
+  },
+  "cfg_burst": {
+   "instances": 33,
+   "detected": 28,
+   "recall": 0.8484848484848485,
+   "ttd_median_s": 2.105898857116699,
+   "also_raised": {}
+  },
+  "cfg_content": {
+   "instances": 33,
+   "detected": 33,
+   "recall": 1.0,
+   "ttd_median_s": 2.0789988040924072,
+   "also_raised": {}
+  },
+  "cfg_newkey": {
+   "instances": 35,
+   "detected": 35,
+   "recall": 1.0,
+   "ttd_median_s": 1.2822449207305908,
+   "also_raised": {}
+  },
+  "cu_silence": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "ttd_median_s": 26.59242594242096,
+   "also_raised": {}
+  },
+  "du_down": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "ttd_median_s": 1.9461864233016968,
+   "also_raised": {}
+  },
+  "du_vanish": {
+   "instances": 35,
+   "detected": 35,
+   "recall": 1.0,
+   "ttd_median_s": 27.323606252670288,
+   "also_raised": {}
+  },
+  "rogue_du": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "ttd_median_s": 1.758523941040039,
+   "also_raised": {}
+  }
+ },
+ "scenarios_v0.1": {
+  "ran_node_outage": {
+   "instances": 103,
+   "detected": 103,
+   "recall": 1.0,
+   "events": 3116,
+   "false_events": 2929,
+   "precision": 0.06001283697047497,
+   "f1": 0.11323039660914322,
+   "ttd_median_s": 2.8288657665252686,
+   "ttd_p95_s": 28.80049705505371,
+   "false_events_during_other_scenarios": 1097,
+   "false_events_outside_scenarios": 1832
+  },
+  "rogue_ran_node": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "events": 142,
+   "false_events": 0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "ttd_median_s": 1.758523941040039,
+   "ttd_p95_s": 4.008032560348511,
+   "false_events_during_other_scenarios": 0,
+   "false_events_outside_scenarios": 0
+  },
+  "oran_config_change": {
+   "instances": 68,
+   "detected": 68,
+   "recall": 1.0,
+   "events": 152,
+   "false_events": 0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "ttd_median_s": 1.552817702293396,
+   "ttd_p95_s": 4.074110984802246,
+   "false_events_during_other_scenarios": 0,
+   "false_events_outside_scenarios": 0
+  },
+  "oran_config_burst": {
+   "instances": 33,
+   "detected": 28,
+   "recall": 0.8484848484848485,
+   "events": 32,
+   "false_events": 0,
+   "precision": 1.0,
+   "f1": 0.9180327868852458,
+   "ttd_median_s": 2.105898857116699,
+   "ttd_p95_s": 4.071056842803955,
+   "false_events_during_other_scenarios": 0,
+   "false_events_outside_scenarios": 0
+  },
+  "ran_mgmt_loss": {
+   "instances": 68,
+   "detected": 68,
+   "recall": 1.0,
+   "events": 68,
+   "false_events": 0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "ttd_median_s": 39.53088068962097,
+   "ttd_p95_s": 53.825862884521484,
+   "false_events_during_other_scenarios": 0,
+   "false_events_outside_scenarios": 0
+  },
+  "_overall": {
+   "instances": 306,
+   "detected": 301,
+   "recall": 0.9836601307189542,
+   "events": 3510,
+   "false_events": 2929,
+   "precision": 0.16552706552706553,
+   "macro_f1": 0.8062526366988777,
+   "hours": 51.82,
+   "false_events_per_hour": 56.522
+  }
+ },
+ "variants_v0.1": {
+  "beacon_loss": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "ttd_median_s": 27.15658700466156,
+   "also_raised": {
+    "ran_node_outage": 31
+   }
+  },
+  "cell_lock": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "ttd_median_s": 1.94774329662323,
+   "also_raised": {
+    "ran_node_outage": 32
+   }
+  },
+  "cfg_burst": {
+   "instances": 33,
+   "detected": 28,
+   "recall": 0.8484848484848485,
+   "ttd_median_s": 2.105898857116699,
+   "also_raised": {
+    "ran_node_outage": 30
+   }
+  },
+  "cfg_content": {
+   "instances": 33,
+   "detected": 33,
+   "recall": 1.0,
+   "ttd_median_s": 2.0789988040924072,
+   "also_raised": {
+    "ran_node_outage": 27
+   }
+  },
+  "cfg_newkey": {
+   "instances": 35,
+   "detected": 35,
+   "recall": 1.0,
+   "ttd_median_s": 1.2822449207305908,
+   "also_raised": {
+    "ran_node_outage": 33
+   }
+  },
+  "cu_silence": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "ttd_median_s": 51.59242594242096,
+   "also_raised": {
+    "ran_node_outage": 34
+   }
+  },
+  "du_down": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "ttd_median_s": 1.9461864233016968,
+   "also_raised": {
+    "ran_node_outage": 30
+   }
+  },
+  "du_vanish": {
+   "instances": 35,
+   "detected": 35,
+   "recall": 1.0,
+   "ttd_median_s": 27.323606252670288,
+   "also_raised": {
+    "ran_node_outage": 33
+   }
+  },
+  "rogue_du": {
+   "instances": 34,
+   "detected": 34,
+   "recall": 1.0,
+   "ttd_median_s": 1.758523941040039,
+   "also_raised": {
+    "ran_node_outage": 34
+   }
+  }
+ }
+}

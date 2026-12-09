@@ -1,0 +1,3 @@
+{"DRB.UEThpDl": "DuUeMetrics.DlDataRate",
+ "DRB.UEThpUl": "DuUeMetrics.UlDataRate",
+ "scale": {"DRB.UEThpDl": 0.001, "DRB.UEThpUl": 0.001}}

@@ -1,0 +1,174 @@
+{
+ "du_vanish (DU disappears; s)": {
+  "10": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "20": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "30": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "35": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "40": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "45": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "60": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "120": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  }
+ },
+ "cu_silence (no CU state; s)": {
+  "10": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "20": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "30": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "35": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "40": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "60": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  }
+ },
+ "beacon_loss (no cell-wrapper beacons; s)": {
+  "10": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "20": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "30": {
+   "instances": 30,
+   "detected": 17,
+   "rate": 0.567
+  },
+  "35": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "40": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "60": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  }
+ },
+ "cfg_content (config changed then reverted; s)": {
+  "5": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "10": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  },
+  "30": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  }
+ },
+ "cfg_burst (updates per 5 s window on one path)": {
+  "2": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "3": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "4": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "5": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "8": {
+   "instances": 30,
+   "detected": 30,
+   "rate": 1.0
+  }
+ },
+ "mimicry (existing digest-less message stream, per window)": {
+  "2": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "3": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "4": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  },
+  "6": {
+   "instances": 30,
+   "detected": 0,
+   "rate": 0.0
+  }
+ }
+}
