@@ -76,3 +76,28 @@
 == w16/w16-rehearsal/pipeline_tb_results.json
 {"runs": ["w16-rehearsal"], "pipeline": "mbp-ai-cti-pipeline-1.0", "merge_gap_min": 5.0, "corr_window_min": 2.0, "cooc": "damped", "quantum_merge": true, "quantum_gap_min": 2.0, "stats": {"incidents_created": 9, "events": 29, "indicators_updated": 1, "incidents_updated": 20, "sightings_created": 1, "sightings_updated": 2}, "incidents": 9, "co_occurrence_links_unique": 0, "incidents_by_technique": {"bulk_capture": 1, "evasion": 1, "gate_insertion": 1, "measurement_tampering": 1, "ml_dos": 1, "model_extraction": 1, "pqc_abnormal": 1, "rogue_xapp_e2": 1, "thermal_relaxation": 1}, "pipeline_latency_ms": {"median": 1.0510769998290925, "p95": 1.5320624001105898, "max": 1.7791840000427328}, "offline_checks": "13/13", "detect_to_query_s": {"n": 29, "median": 0.31, "p95": 30.493399999999998, "max": 30.867}, "detect_to_full_context_s": {"n": 29, "median": 0.41, "p95": 30.5324, "max": 30.902}, "detect_to_ingest_s": {"n": 29, "median": 0.211, "p95": 0.4791999999999999, "max": 0.769}, "prep_s": {"n": 29, "median": 0.002, "p95": 0.003, "max": 0.004}, "incident_import_s": {"n": 29, "median": 0.034, "p95": 0.04179999999999999, "max": 0.053}, "context_import_s": {"n": 29, "median": 0.046, "p95": 0.1608, "max": 0.188}, "w2_target_p95_lt_5s": false}
 
+
+== UCD dRAX O-RAN testbed: W12-W16 on the real testbed (6-9 Dec 2026) ==
+Testbed: Firecell/Accelleran dRAX RIC/SMO 192.168.122.100 on netslabsvdu2; Accelleran O-DUs 0-235 (cell PCI 4)
+and 0-238 (cell PCI 3); no UE, DU metrics export off. All tools read-only on the Kafka Databus.
+Chain: drax_state_sensor + drax_state_detector v0.2 + drax_groups_sensor v0.2 (server) -> drax_pull (SSH)
+-> run_pipeline_drax + drax_cti (laptop) -> OpenCTI 7.261207.0 (Docker Desktop).
+W12 quiet live operation : 23.4 h, 16,821 state windows, 0 false alarms
+W13 trace-driven         : 306 injected instances, 9 scenarios, 51.8 h replayed on real traffic;
+                           v0.2 recall 0.984, precision 1.000, macro F1 0.984, 0 false events/h
+                           (v0.1: macro F1 0.806, 56.5 false events/h)
+W13 evasion              : outages/silences <= 20 s missed, >= 30 s detected; config bursts <= 5 per 5 s missed;
+                           config change detected even if reverted after 5 s
+W13 poisoning            : 1 poisoned baseline window hides the same attack; --min-support 0.1 blocks
+                           up to 8.4 % poisoning with 0 extra false alarms
+W13 live attack          : unauthorised Databus client x5: 5/5, F1 1.0, TTD median 3.4 s,
+                           client joins -> incident searchable in OpenCTI median 4.4 s (max 7.0 s)
+W14 crypto posture       : dashboard TLS 1.3 with hybrid PQC X25519MLKEM768;
+                           Kafka Databus: no TLS, no authentication (finding, shared with the admin only)
+W15 tuning               : detector v0.2, min-support 0.1, groups sensor v0.2, per-DU/cell/Databus assets,
+                           OpenCTI dashboard v3 (kit/drax/results/opencti_dashboard_v3.*)
+W16 end-to-end latency   : 10 outages, fault -> incident searchable in OpenCTI median 3.1 s, max 3.9 s
+Code   : kit/drax/{server,laptop,results}, kit/tb/cti/drax_cti.py, kit/tb/cti/run_pipeline_drax.py
+Report : reports/MBP_dRAX_W13-W16_Report.docx (also a chapter of MBP_SHIELD-6G_Final_Technical_Report.docx)
+Open (needs the testbed admin): real DU/cell events, KPM/UE-based AI attacks, xApp tests,
+PQC attack scenario on a real interface, Databus TLS/authentication.
