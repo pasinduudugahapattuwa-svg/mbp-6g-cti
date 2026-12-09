@@ -101,3 +101,9 @@ Code   : kit/drax/{server,laptop,results}, kit/tb/cti/drax_cti.py, kit/tb/cti/ru
 Report : reports/MBP_dRAX_W13-W16_Report.docx (also a chapter of MBP_SHIELD-6G_Final_Technical_Report.docx)
 Open (needs the testbed admin): real DU/cell events, KPM/UE-based AI attacks, xApp tests,
 PQC attack scenario on a real interface, Databus TLS/authentication.
+
+== Handover location (9 Dec 2026) ==
+Reference copy: GitHub mbp-6g-cti (branch main). The Ubuntu laptop netslab@cumucore is no longer used;
+its ~/mbp_handover and mbp_handover_20261128.tgz hold the 28 Nov state only and are superseded.
+Current archive: mbp_handover_<date>.zip + mbp-6g-cti_<date>.bundle (full history) + SHA256SUMS_<date>.txt,
+made on the Windows laptop with git archive / git bundle. The srsRAN testbed can be rebuilt from the kit (runbook Part B).
